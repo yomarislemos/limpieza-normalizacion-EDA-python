@@ -1,0 +1,13 @@
+id_producto;producto;categoria;precio_lista;margen
+1;Laptop Pro 14;Tecnología;3200000;0.18
+2;Audífonos BT;Tecnología;180000;0.4
+3;Smartphone X;Tecnología;1900000;0.15
+4;Monitor 27'';Tecnología;950000;0.22
+5;Silla Ergonómica;Hogar;780000;0.3
+6;Escritorio Elevable;Hogar;1250000;0.28
+7;Lámpara LED;Hogar;95000;0.45
+8;Cafetera Express;Hogar;420000;0.33
+9;Tenis Running;Deportes;360000;0.38
+10;Bicicleta MTB;Deportes;2100000;0.2
+11;Mat de Yoga;Deportes;85000;0.5
+12;Mochila Outdoor;Deportes;210000;0.42

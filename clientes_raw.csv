@@ -1,0 +1,1546 @@
+id_cliente;nombre;email;ciudad;edad;segmento;fecha_registro
+1496;Laura Moreno;laura.moreno1496@mail.com;Bogotá;32;Regular;9/05/2023
+544;Valentina Jiménez;valentina.jimenez544@mail.com;B/manga;45;Regular;13/07/2022
+1269;Carlos Torres;carlos.torres1269@mail.com;CARTAGENA;36;Regular;16/04/2022
+529;Natalia Díaz;natalia.diaz529@mail.com;Bogotá;35;Regular;1/03/2023
+1095;Andrés García;andres.garcia1095@mail.com;Bogotá;32;Regular;24/06/2022
+808;JUAN MARTÍNEZ                 ;juan.martinez808@mail.com;Bogotá;26;Regular;19/04/2023
+71;Mariana Gómez;mariana.gomez71@mail.com;bogota;33;Regular;20/11/2023
+862;Natalia Rentería;natalia.renteria862@mail.com;Medellin ;21;Premium;27/12/2023
+1204;Mariana Mosquera;mariana.mosquera1204@mail.com;cartagena;41;Nuevo;10/03/2022
+1175;Camila Cano;camila.cano1175@mail.com;cali;42;Regular;12/08/2024
+429;Camila Martínez;camila.martinez429@mail.com;Medellin ;30;Nuevo;20/07/2024
+1409;Camila Martínez;camila.martinez1409@mail.com;B/manga;42;Regular;26/11/2022
+1293;Mateo Jiménez;mateo.jimenez1293@mail.com;barranquilla;56;Premium;5/09/2023
+317;Felipe López;felipe.lopez317@mail.com;Barranquilla;18;Regular;12/06/2023
+31;Mateo Gómez;mateo.gomez31@mail.com;Bogotá;58;Nuevo;2/03/2023
+969;Natalia Rodríguez;natalia.rodriguez969@mail.com;CALI;33;Regular;9/12/2023
+307;Daniela Rodríguez;daniela.rodriguez307@mail.com;Medellín;35;Regular;24/08/2022
+937;Valentina Moreno;valentina.moreno937@mail.com;CALI;19;Nuevo;11/07/2022
+579;Natalia García;natalia.garcia579@mail.com;bogota;43;Regular;11/02/2022
+340;Carlos Díaz;carlos.diaz340@mail.com;B/quilla;27;Regular;7/03/2023
+480;Juan Rentería;juan.renteria480@mail.com;MEDELLIN;;Nuevo;23/09/2024
+678;Juan Torres;juan.torres678@mail.com;cartagena;32;Premium;15/03/2022
+608;Sofía Martínez;sofia.martinez608@mail.com;Pereira;52;Regular;25/03/2023
+372;Isabella López;isabella.lopez372@mail.com;bogota;;Regular;21/09/2022
+469;Valentina Mosquera;valentina.mosquera469@mail.com;Bogota D.C.;52;Premium;9/01/2022
+276;Mateo Martínez;mateo.martinez276@mail.com;bogota;18;Premium;29/04/2024
+1048;Sebastián Vargas;sebastian.vargas1048@mail.com;MEDELLIN;62;Regular;12/05/2024
+933;Daniela Martínez;daniela.martinez933@mail.com;cali;37;Regular;24/03/2022
+702;Sebastián Rodríguez;sebastian.rodriguez702@mail.com;bucaramanga;31;Regular;23/10/2022
+487;Andrés Mosquera;andres.mosquera487@mail.com;Medellín;43;Regular;20/04/2024
+1173;Laura Mosquera;laura.mosquera1173@mail.com;Bogotá;31;Regular;16/09/2022
+1390;Natalia López;natalia.lopez1390@mail.com;Medellín;31;Premium;20/04/2022
+840;Natalia Gómez;natalia.gomez840@mail.com;Medellín;55;Regular;5/04/2023
+1363;Andrés Mosquera;andres.mosquera1363@mail.com;bogota;27;Regular;15/03/2024
+100;Valentina Jiménez;valentina.jimenez100@mail.com;medellin;21;Regular;1/10/2022
+847;Valentina Hernández;valentina.hernandez847@mail.com;cartagena;45;Nuevo;11/09/2022
+1191;Laura Jiménez;laura.jimenez1191@mail.com;B/manga;42;Regular;10/12/2022
+463;Felipe Martínez;felipe.martinez463@mail.com;cali;39;Regular;19/08/2023
+384;Santiago Mosquera;santiago.mosquera384@mail.com;barranquilla;50;Regular;5/07/2022
+507;Sofía Ramírez;sofia.ramirez507@mail.com;Bogotá;26;Nuevo;18/02/2023
+484;Mariana Rentería;mariana.renteria484@mail.com;Medellin ;49;Regular;28/02/2023
+169;Andrés Díaz;andres.diaz169@mail.com;Medellín;40;Nuevo;13/10/2022
+60;Isabella Mosquera;isabella.mosquera60@mail.com;CARTAGENA;55;Nuevo;19/08/2024
+24;Natalia Martínez;natalia.martinez24@mail.com;Barranquilla;53;Nuevo;23/11/2022
+1250;Carlos Zapata;carlos.zapata1250@mail.com;Medellin ;47;Nuevo;14/08/2023
+345;Natalia Jiménez;natalia.jimenez345@mail.com;medellin;52;Regular;24/06/2022
+50;Mariana Rodríguez;mariana.rodriguez50@mail.com;MEDELLIN;38;Regular;3/03/2024
+1287;NATALIA GARCÍA                ;natalia.garcia1287@mail.com;CALI;47;Nuevo;5/09/2022
+1023;Diego López;diego.lopez1023@mail.com;Bogota D.C.;34;Regular;30/12/2023
+755;Sofía García;;PEREIRA;37;Nuevo;16/03/2024
+515;Carlos Moreno;carlos.moreno515@mail.com;Bogotá;18;Regular;8/03/2024
+221;Valentina Gómez;valentina.gomez221@mail.com;MEDELLIN;40;;16/01/2022
+1069;Andrés Ramírez;andres.ramirez1069@mail.com;CALI;21;Regular;10/02/2022
+1161;Sebastián Ramírez;sebastian.ramirez1161@mail.com;cartagena;;Regular;30/07/2024
+66;Andrés Torres;;BOGOTA;;Regular;21/07/2024
+430;Felipe Zapata;felipe.zapata430@mail.com;bogota;52;Regular;11/12/2022
+479;Isabella Rodríguez;isabella.rodriguez479@mail.com;Barranquilla;33;Nuevo;16/04/2023
+637;Santiago Díaz;santiago.diaz637@mail.com;bogota;41;Premium;27/03/2024
+994;Laura Vargas;laura.vargas994@mail.com;Bucaramanga;;Regular;4/05/2024
+1031;Mateo Cano;mateo.cano1031@mail.com;Cali ;21;Regular;8/12/2023
+938;Valentina Moreno;valentina.moreno938@mail.com;cali;53;Regular;2/09/2024
+813;Isabella Díaz;;BOGOTA;58;Regular;15/02/2023
+683;Carlos Vargas;carlos.vargas683@mail.com;Cartagena;31;Premium;16/01/2024
+240;Isabella López;isabella.lopez240@mail.com;barranquilla;28;Regular;13/04/2023
+124;MATEO RODRÍGUEZ               ;mateo.rodriguez124@mail.com;MEDELLIN;42;Nuevo;18/05/2022
+644;Mateo Vargas;mateo.vargas644@mail.com;CARTAGENA;47;Nuevo;10/10/2023
+77;Andrés Díaz;andres.diaz77@mail.com;barranquilla;39;Nuevo;15/07/2024
+846;Camila García;camila.garcia846@mail.com;Medellin ;32;Premium;22/09/2024
+1275;Mariana Díaz;mariana.diaz1275@mail.com;barranquilla;28;Regular;30/05/2023
+782;Isabella Hernández;isabella.hernandez782@mail.com;medellin;25;Regular;26/01/2023
+52;Santiago Mosquera;santiago.mosquera52@mail.com;bogota;34;Regular;7/05/2023
+71;Mariana Gómez;mariana.gomez71@mail.com;bogota;33;Regular;20/11/2023
+434;Valentina Zapata;valentina.zapata434@mail.com;CARTAGENA;18;Regular;13/05/2023
+1286;CAMILA GÓMEZ                  ;camila.gomez1286@mail.com;Cali ;;Nuevo;3/06/2023
+241;Valentina Ramírez;valentina.ramirez241@mail.com;Medellin ;30;Regular;21/05/2022
+125;Diego Díaz;diego.diaz125@mail.com;bogota;34;Premium;28/05/2024
+1102;Mateo López;mateo.lopez1102@mail.com;Cali ;41;Premium;17/04/2023
+375;NATALIA RAMÍREZ               ;natalia.ramirez375@mail.com;bucaramanga;34;Regular;18/10/2022
+1400;Daniela López;daniela.lopez1400@mail.com;BOGOTA;;Premium;21/01/2022
+980;Sebastián Martínez;sebastian.martinez980@mail.com;B/manga;27;Nuevo;18/10/2023
+975;Valentina Gómez;valentina.gomez975@mail.com;BOGOTA;40;Regular;17/03/2024
+333;Daniela Vargas;daniela.vargas333@mail.com;bogota;31;Regular;9/02/2023
+1147;Sofía Vargas;sofia.vargas1147@mail.com;Barranquilla;32;Regular;12/11/2023
+260;Sebastián Vargas;sebastian.vargas260@mail.com;Bucaramanga;47;Nuevo;23/02/2023
+176;MATEO ZAPATA                  ;mateo.zapata176@mail.com;B/manga;42;Premium;9/02/2022
+1484;Juan Mosquera;juan.mosquera1484@mail.com;cali;18;Regular;30/04/2024
+716;Mariana Ramírez;mariana.ramirez716@mail.com;MEDELLIN;18;Regular;29/12/2023
+602;Mariana Moreno;mariana.moreno602@mail.com;Medellín;44;Regular;7/08/2024
+899;Juan García;juan.garcia899@mail.com;Medellín;46;Regular;13/06/2024
+1091;Sofía Gómez;sofia.gomez1091@mail.com;B/quilla;46;Regular;15/02/2023
+1422;Carlos Rentería;carlos.renteria1422@mail.com;Medellín;36;Premium;25/02/2023
+1019;Camila Martínez;camila.martinez1019@mail.com;BOGOTA;18;Premium;16/07/2024
+1375;Natalia Ramírez;natalia.ramirez1375@mail.com;MEDELLIN;54;Regular;19/01/2023
+1308;SANTIAGO GARCÍA               ;;barranquilla;56;Nuevo;1/10/2022
+1337;Isabella Zapata;isabella.zapata1337@mail.com;Cali ;25;Nuevo;17/10/2022
+486;Santiago Rentería;santiago.renteria486@mail.com;Bucaramanga;33;Regular;22/03/2022
+353;Daniela Torres;daniela.torres353@mail.com;bogota;44;Nuevo;6/09/2022
+68;Andrés Vargas;andres.vargas68@mail.com;medellin;38;Premium;15/08/2022
+845;Camila Vargas;camila.vargas845@mail.com;barranquilla;31;Regular;28/10/2022
+907;Laura Hernández;laura.hernandez907@mail.com;cali;55;Regular;4/04/2022
+271;Daniela Hernández;daniela.hernandez271@mail.com;CALI;46;;15/08/2022
+423;Mariana Mosquera;mariana.mosquera423@mail.com;bogota;39;Regular;13/06/2023
+536;Valentina Mosquera;valentina.mosquera536@mail.com;Barranquilla;22;Regular;29/03/2023
+1442;Sofía Cano;sofia.cano1442@mail.com;Medellin ;35;Regular;24/06/2024
+1433;Valentina Martínez;valentina.martinez1433@mail.com;CALI;27;Regular;17/08/2023
+910;JUAN RODRÍGUEZ                ;juan.rodriguez910@mail.com;Bucaramanga;59;Nuevo;17/01/2024
+424;Sebastián Ramírez;sebastian.ramirez424@mail.com;Bogota D.C.;22;Nuevo;10/05/2022
+811;Camila García;camila.garcia811@mail.com;Pereira;23;Regular;23/02/2022
+966;Sebastián López;;Barranquilla;18;Nuevo;3/01/2024
+30;Mateo Cano;mateo.cano30@mail.com;MEDELLIN;55;Regular;28/02/2022
+586;Natalia Moreno;natalia.moreno586@mail.com;Medellin ;36;;16/05/2022
+539;Sofía Zapata;sofia.zapata539@mail.com;cali;48;Nuevo;21/11/2022
+1053;Sofía López;sofia.lopez1053@mail.com;Cali ;18;Regular;24/05/2023
+1213;Mateo Zapata;mateo.zapata1213@mail.com;Medellin ;49;Nuevo;8/05/2024
+136;Daniela Díaz;daniela.diaz136@mail.com;bogota;54;Premium;7/10/2022
+680;Natalia Torres;natalia.torres680@mail.com;PEREIRA;43;Regular;28/06/2022
+426;Santiago Martínez;santiago.martinez426@mail.com;Medellín;25;Regular;26/11/2023
+527;Natalia Vargas;natalia.vargas527@mail.com;cartagena;30;Regular;5/07/2023
+1094;Laura Gómez;laura.gomez1094@mail.com;MEDELLIN;36;Premium;21/03/2023
+1439;Andrés Cano;andres.cano1439@mail.com;Medellin ;38;Regular;14/06/2024
+368;Andrés Rentería;andres.renteria368@mail.com;medellin;35;Regular;6/02/2022
+185;Mateo Hernández;mateo.hernandez185@mail.com;medellin;46;Nuevo;30/05/2023
+245;Isabella López;isabella.lopez245@mail.com;Barranquilla;33;Premium;13/06/2022
+1360;Andrés Torres;andres.torres1360@mail.com;bogota;35;Regular;30/01/2022
+381;Camila Ramírez;camila.ramirez381@mail.com;BOGOTA;;Premium;26/12/2022
+1358;Valentina Rentería;valentina.renteria1358@mail.com;BOGOTA;26;Regular;25/08/2022
+1334;Mariana Díaz;mariana.diaz1334@mail.com;cartagena;50;Regular;19/06/2023
+842;Isabella Ramírez;isabella.ramirez842@mail.com;Medellín;54;Premium;20/08/2024
+1108;Natalia García;natalia.garcia1108@mail.com;Medellin ;-1;Regular;17/12/2022
+382;Natalia García;natalia.garcia382@mail.com;cali;;Regular;15/03/2022
+590;Diego Rodríguez;diego.rodriguez590@mail.com;BOGOTA;39;Regular;26/04/2023
+675;Sebastián López;sebastian.lopez675@mail.com;Bogota D.C.;23;Regular;23/01/2022
+1106;Valentina Rentería;valentina.renteria1106@mail.com;MEDELLIN;22;Regular;24/09/2024
+671;Carlos Rodríguez;carlos.rodriguez671@mail.com;bogota;49;Nuevo;30/05/2024
+142;Santiago Rodríguez;santiago.rodriguez142@mail.com;medellin;43;Premium;8/02/2024
+1366;Camila Rodríguez;camila.rodriguez1366@mail.com;MEDELLIN;42;Regular;11/04/2024
+1059;Laura Rodríguez;laura.rodriguez1059@mail.com;Bogotá;51;Regular;11/08/2023
+1244;Mateo Zapata;mateo.zapata1244@mail.com;barranquilla;34;Nuevo;29/04/2022
+983;SOFÍA MARTÍNEZ                ;sofia.martinez983@mail.com;Medellín;32;Regular;8/09/2024
+1243;Carlos Díaz;carlos.diaz1243@mail.com;medellin;34;Nuevo;29/05/2024
+1474;Santiago Zapata;santiago.zapata1474@mail.com;bucaramanga;51;Nuevo;15/02/2024
+325;Carlos Rentería;carlos.renteria325@mail.com;Barranquilla;39;Regular;24/03/2024
+1054;Carlos López;carlos.lopez1054@mail.com;pereira;27;Regular;9/02/2023
+204;Felipe López;felipe.lopez204@mail.com;cali;40;Regular;5/10/2022
+199;Andrés Hernández;andres.hernandez199@mail.com;pereira;-1;Regular;15/03/2022
+45;Juan López;juan.lopez45@mail.com;Bogota D.C.;37;Regular;5/02/2023
+927;Sofía Martínez;sofia.martinez927@mail.com;MEDELLIN;20;Nuevo;18/09/2022
+352;Camila García;camila.garcia352@mail.com;bucaramanga;38;Nuevo;15/07/2023
+947;Carlos Rentería;carlos.renteria947@mail.com;MEDELLIN;45;Nuevo;15/05/2023
+1202;Mateo Rentería;mateo.renteria1202@mail.com;BOGOTA;33;Premium;2/07/2022
+1259;Sofía Hernández;sofia.hernandez1259@mail.com;cali;43;Regular;15/08/2022
+116;Sebastián Martínez;sebastian.martinez116@mail.com;medellin;30;;22/09/2023
+572;Laura Moreno;laura.moreno572@mail.com;Bogota D.C.;53;Regular;28/01/2023
+1007;Diego Torres;diego.torres1007@mail.com;B/manga;20;Regular;4/04/2023
+809;Laura García;laura.garcia809@mail.com;cali;34;Regular;19/12/2023
+355;Carlos Gómez;carlos.gomez355@mail.com;Cartagena;36;Premium;18/01/2024
+1075;Mateo Rentería;mateo.renteria1075@mail.com;Bogota D.C.;28;Regular;24/09/2024
+221;Valentina Gómez;valentina.gomez221@mail.com;MEDELLIN;40;;16/01/2022
+622;Mateo Zapata;mateo.zapata622@mail.com;Medellín;55;Regular;24/08/2024
+79;Sebastián Gómez;correo_invalido.com;PEREIRA;18;Regular;13/09/2023
+310;Juan Zapata;juan.zapata310@mail.com;medellin;18;Regular;10/01/2023
+1424;Isabella Díaz;isabella.diaz1424@mail.com;Cali ;42;Regular;19/02/2023
+673;Isabella Zapata;isabella.zapata673@mail.com;BOGOTA;;Nuevo;25/10/2022
+868;DIEGO MARTÍNEZ                ;diego.martinez868@mail.com;bogota;18;Nuevo;30/04/2023
+1253;Juan Vargas;juan.vargas1253@mail.com;Cartagena;20;Nuevo;2/03/2023
+552;Laura García;laura.garcia552@mail.com;Medellín;33;Regular;4/08/2024
+16;Mariana Cano;mariana.cano16@mail.com;medellin;29;Regular;6/10/2022
+1433;Valentina Martínez;valentina.martinez1433@mail.com;CALI;27;Regular;17/08/2023
+797;Carlos Martínez;carlos.martinez797@mail.com;barranquilla;48;Nuevo;25/02/2024
+1162;Mateo Rentería;mateo.renteria1162@mail.com;Bogotá;44;Premium;12/04/2022
+1231;Diego Zapata;diego.zapata1231@mail.com;Medellin ;45;Regular;21/08/2023
+1205;Isabella Gómez;isabella.gomez1205@mail.com;barranquilla;46;Regular;27/11/2023
+498;Andrés Zapata;andres.zapata498@mail.com;Bogotá;27;Regular;6/12/2022
+1324;Natalia Zapata;natalia.zapata1324@mail.com;Pereira;43;Regular;22/02/2022
+553;Diego Hernández;diego.hernandez553@mail.com;bogota;18;Regular;12/03/2023
+186;Mateo Díaz;mateo.diaz186@mail.com;Medellín;30;Regular;15/10/2023
+1132;Isabella Moreno;isabella.moreno1132@mail.com;Bogotá;36;Regular;12/09/2023
+1262;Natalia Ramírez;natalia.ramirez1262@mail.com;bucaramanga;40;Nuevo;6/06/2023
+1377;Carlos Moreno;carlos.moreno1377@mail.com;Medellin ;56;Regular;6/11/2022
+775;Diego Martínez;diego.martinez775@mail.com;Cartagena;32;Regular;20/03/2022
+1038;Camila Torres;camila.torres1038@mail.com;Bogota D.C.;20;Regular;4/03/2024
+901;Camila Rodríguez;camila.rodriguez901@mail.com;cali;33;Regular;14/11/2023
+1068;Isabella Moreno;isabella.moreno1068@mail.com;medellin;38;Regular;10/05/2022
+1421;Carlos Hernández;carlos.hernandez1421@mail.com;Pereira;50;Regular;1/01/2024
+1049;Isabella Torres;isabella.torres1049@mail.com;Bogotá;0;Regular;3/04/2022
+584;Camila Moreno;camila.moreno584@mail.com;Medellin ;55;Premium;24/01/2024
+746;Andrés Mosquera;;Medellín;35;Regular;6/06/2024
+665;Sebastián Zapata;sebastian.zapata665@mail.com;Cartagena;46;Regular;21/10/2022
+57;SOFÍA CANO                    ;sofia.cano57@mail.com;bucaramanga;41;Nuevo;20/03/2024
+1014;Andrés Rentería;andres.renteria1014@mail.com;MEDELLIN;44;Regular;31/01/2022
+1214;Diego Díaz;diego.diaz1214@mail.com;medellin;18;Regular;10/08/2024
+1186;Daniela Torres;daniela.torres1186@mail.com;Barranquilla;;Premium;23/07/2023
+1471;Natalia Vargas;natalia.vargas1471@mail.com;Bogota D.C.;32;Regular;9/09/2023
+238;Laura Gómez;laura.gomez238@mail.com;MEDELLIN;36;Premium;13/09/2023
+44;Andrés Vargas;andres.vargas44@mail.com;Medellin ;33;Regular;19/08/2024
+1320;Laura Jiménez;laura.jimenez1320@mail.com;bucaramanga;40;Regular;13/06/2022
+383;Carlos Martínez;carlos.martinez383@mail.com;Bogota D.C.;53;Regular;16/07/2024
+905;MATEO RAMÍREZ                 ;mateo.ramirez905@mail.com;CARTAGENA;150;Regular;27/04/2024
+662;Felipe López;felipe.lopez662@mail.com;Medellín;43;Nuevo;5/01/2023
+102;Santiago Jiménez;santiago.jimenez102@mail.com;Medellín;35;Nuevo;16/01/2022
+452;Natalia Vargas;natalia.vargas452@mail.com;Medellín;42;Nuevo;22/07/2022
+591;Mariana Cano;mariana.cano591@mail.com;bogota;32;Regular;8/06/2023
+108;Isabella Vargas;isabella.vargas108@mail.com;Medellín;53;Regular;28/06/2022
+367;Mateo Gómez;mateo.gomez367@mail.com;Bucaramanga;29;Regular;5/12/2023
+1079;Laura Zapata;laura.zapata1079@mail.com;medellin;27;Nuevo;21/06/2024
+332;Andrés Zapata;andres.zapata332@mail.com;Pereira;34;Regular;1/11/2022
+421;Natalia Ramírez;natalia.ramirez421@mail.com;Bogota D.C.;43;Regular;5/12/2022
+275;Laura Rentería;laura.renteria275@mail.com;CALI;24;Premium;28/03/2022
+1203;Carlos López;carlos.lopez1203@mail.com;BOGOTA;53;Premium;26/09/2024
+814;Daniela Rodríguez;daniela.rodriguez814@mail.com;Medellin ;;Regular;26/06/2024
+737;Felipe López;felipe.lopez737@mail.com;MEDELLIN;25;Regular;20/08/2024
+129;Sebastián Ramírez;sebastian.ramirez129@mail.com;MEDELLIN;18;Regular;21/12/2023
+272;Camila Ramírez;camila.ramirez272@mail.com;Barranquilla;20;Regular;9/02/2022
+863;Juan Zapata;juan.zapata863@mail.com;bogota;41;Premium;12/02/2024
+343;Sebastián Mosquera;sebastian.mosquera343@mail.com;Medellin ;35;Regular;14/05/2024
+719;Santiago García;santiago.garcia719@mail.com;bucaramanga;18;Regular;5/05/2023
+1410;Daniela Hernández;daniela.hernandez1410@mail.com;cali;43;Premium;12/06/2023
+514;Diego Cano;diego.cano514@mail.com;bogota;38;Nuevo;11/05/2023
+1270;Camila Zapata;camila.zapata1270@mail.com;PEREIRA;38;Nuevo;22/04/2024
+533;Valentina Gómez;valentina.gomez533@mail.com;BOGOTA;57;;11/10/2023
+1404;Andrés Vargas;andres.vargas1404@mail.com;pereira;41;Nuevo;31/08/2024
+304;Natalia García;natalia.garcia304@mail.com;CALI;42;Regular;21/03/2024
+1109;Carlos Díaz;carlos.diaz1109@mail.com;cali;38;Regular;28/12/2023
+1285;Laura Cano;laura.cano1285@mail.com;medellin;-1;Regular;22/09/2022
+248;Laura Ramírez;;BOGOTA;28;Regular;30/04/2022
+33;Juan Cano;juan.cano33@mail.com;Cali ;36;Regular;13/04/2024
+1106;Valentina Rentería;valentina.renteria1106@mail.com;MEDELLIN;22;Regular;24/09/2024
+616;Isabella López;isabella.lopez616@mail.com;bucaramanga;18;Nuevo;11/08/2024
+1085;Santiago Hernández;santiago.hernandez1085@mail.com;Medellin ;;Nuevo;15/07/2022
+555;Carlos Jiménez;carlos.jimenez555@mail.com;BOGOTA;51;Nuevo;29/11/2023
+491;Natalia Díaz;natalia.diaz491@mail.com;Medellín;59;Premium;31/08/2022
+362;Natalia García;natalia.garcia362@mail.com;Pereira;44;Nuevo;16/06/2023
+262;Valentina Ramírez;valentina.ramirez262@mail.com;MEDELLIN;33;Regular;19/12/2023
+1466;Juan Vargas;juan.vargas1466@mail.com;Bogota D.C.;31;Regular;1/03/2024
+923;Mateo Gómez;mateo.gomez923@mail.com;B/quilla;32;Nuevo;27/08/2022
+232;Diego Cano;diego.cano232@mail.com;Medellin ;30;Nuevo;21/11/2022
+1207;Sofía Jiménez;sofia.jimenez1207@mail.com;Bucaramanga;35;Nuevo;10/08/2023
+1321;Juan Díaz;juan.diaz1321@mail.com;bogota;31;Regular;8/05/2023
+483;Daniela Rodríguez;daniela.rodriguez483@mail.com;Cartagena;25;Regular;27/06/2023
+164;Laura Díaz;laura.diaz164@mail.com;medellin;41;Premium;13/09/2023
+630;Andrés Hernández;andres.hernandez630@mail.com;MEDELLIN;31;Nuevo;29/04/2022
+1491;DANIELA TORRES                ;daniela.torres1491@mail.com;barranquilla;18;Premium;17/01/2022
+1312;Andrés García;andres.garcia1312@mail.com;cartagena;31;Premium;19/08/2023
+756;Mateo Moreno;;Bogotá;36;Nuevo;25/04/2023
+1497;Sofía García;sofia.garcia1497@mail.com;Cali ;21;Regular;8/08/2022
+612;Mateo Moreno;mateo.moreno612@mail.com;bogota;25;Regular;29/04/2024
+1380;Sofía Zapata;sofia.zapata1380@mail.com;MEDELLIN;26;Regular;29/10/2022
+354;Laura Martínez;;Barranquilla;33;Premium;21/06/2023
+1223;Carlos Gómez;;BOGOTA;46;Premium;26/01/2024
+472;Mariana Cano;mariana.cano472@mail.com;pereira;;Premium;13/03/2022
+193;Sebastián Moreno;sebastian.moreno193@mail.com;MEDELLIN;35;Nuevo;10/01/2023
+711;Isabella Jiménez;isabella.jimenez711@mail.com;pereira;52;Regular;7/11/2023
+351;Sofía Gómez;sofia.gomez351@mail.com;MEDELLIN;47;Regular;11/11/2022
+979;Andrés Gómez;;Bogota D.C.;56;Regular;19/09/2023
+1399;Camila Rentería;;cali;37;Regular;4/01/2024
+64;Carlos Cano;;bucaramanga;25;Nuevo;16/04/2024
+722;Natalia Martínez;;BOGOTA;;Regular;18/11/2022
+1092;Mateo Ramírez;mateo.ramirez1092@mail.com;B/manga;44;Nuevo;7/02/2023
+949;Carlos Rentería;carlos.renteria949@mail.com;CALI;40;Regular;4/04/2024
+844;Camila Jiménez;camila.jimenez844@mail.com;BOGOTA;36;Regular;8/12/2023
+290;Mateo Rentería;mateo.renteria290@mail.com;Medellín;27;Regular;13/07/2024
+433;Diego Mosquera;diego.mosquera433@mail.com;barranquilla;23;Nuevo;28/02/2023
+589;Diego García;diego.garcia589@mail.com;barranquilla;;Nuevo;21/01/2024
+219;Mateo Ramírez;mateo.ramirez219@mail.com;cali;27;Regular;11/03/2023
+1339;Mariana López;mariana.lopez1339@mail.com;bogota;45;;9/11/2023
+1247;Diego López;diego.lopez1247@mail.com;medellin;42;Regular;25/03/2022
+1413;DANIELA TORRES                ;daniela.torres1413@mail.com;Bogota D.C.;25;Regular;12/11/2023
+629;Sofía Gómez;sofia.gomez629@mail.com;MEDELLIN;47;Nuevo;28/07/2022
+1097;Diego Díaz;diego.diaz1097@mail.com;medellin;28;Nuevo;24/09/2024
+1273;Natalia López;natalia.lopez1273@mail.com;B/manga;32;Regular;18/05/2023
+1103;Natalia Rentería;natalia.renteria1103@mail.com;Bogota D.C.;52;Nuevo;8/09/2022
+428;Mariana Martínez;mariana.martinez428@mail.com;B/quilla;27;Regular;1/10/2022
+655;Sofía Jiménez;sofia.jimenez655@mail.com;cali;23;Premium;12/03/2023
+1033;Felipe Cano;correo_invalido.com;Cali ;35;Regular;16/11/2022
+561;Sofía Cano;sofia.cano561@mail.com;B/manga;18;Regular;25/01/2023
+298;Mateo Martínez;mateo.martinez298@mail.com;Bogotá;47;Regular;14/05/2022
+959;Carlos Torres;carlos.torres959@mail.com;MEDELLIN;35;Regular;14/02/2023
+611;Diego García;diego.garcia611@mail.com;BOGOTA;38;Regular;13/11/2022
+299;Daniela Torres;daniela.torres299@mail.com;cali;39;Nuevo;30/06/2023
+1090;Valentina Hernández;valentina.hernandez1090@mail.com;BOGOTA;56;Regular;20/03/2024
+661;Valentina Rentería;valentina.renteria661@mail.com;bogota;48;Nuevo;17/06/2022
+1444;Laura López;laura.lopez1444@mail.com;Medellin ;31;Nuevo;6/10/2022
+412;Santiago Cano;santiago.cano412@mail.com;MEDELLIN;70;Regular;17/08/2023
+620;Valentina Jiménez;;medellin;29;Regular;11/03/2024
+1240;Camila Hernández;camila.hernandez1240@mail.com;Cali ;21;Regular;8/03/2023
+278;Mariana Martínez;mariana.martinez278@mail.com;Bogotá;52;Premium;17/07/2024
+1200;SEBASTIÁN GÓMEZ               ;sebastian.gomez1200@mail.com;CARTAGENA;28;Premium;12/04/2024
+880;Isabella Moreno;isabella.moreno880@mail.com;CALI;150;Nuevo;9/05/2023
+611;Diego García;diego.garcia611@mail.com;BOGOTA;38;Regular;13/11/2022
+237;Isabella Díaz;;Bucaramanga;47;Regular;15/06/2022
+1281;Felipe García;felipe.garcia1281@mail.com;Medellin ;26;Nuevo;22/06/2023
+1353;Mateo Gómez;mateo.gomez1353@mail.com;CARTAGENA;26;Premium;28/06/2023
+1489;Juan Cano;;medellin;51;Nuevo;7/01/2022
+906;Felipe Mosquera;felipe.mosquera906@mail.com;medellin;35;Nuevo;16/04/2022
+1230;Daniela Torres;;B/manga;18;Regular;15/01/2024
+209;Daniela López;daniela.lopez209@mail.com;cartagena;24;Regular;20/03/2023
+395;Felipe Martínez;felipe.martinez395@mail.com;Bogota D.C.;;Regular;14/01/2024
+427;Diego Hernández;correo_invalido.com;Bogotá;37;Regular;17/09/2024
+889;Camila Zapata;camila.zapata889@mail.com;barranquilla;44;Regular;20/06/2024
+59;Felipe Zapata;felipe.zapata59@mail.com;CALI;33;Premium;15/04/2022
+900;Sebastián Jiménez;sebastian.jimenez900@mail.com;Cali ;32;Premium;13/04/2022
+1492;Mateo Moreno;mateo.moreno1492@mail.com;Cartagena;37;Regular;24/12/2022
+495;Daniela Rentería;daniela.renteria495@mail.com;BOGOTA;45;Regular;26/04/2024
+766;Mariana Gómez;mariana.gomez766@mail.com;Medellín;33;Premium;4/03/2023
+1226;Carlos Vargas;carlos.vargas1226@mail.com;B/quilla;29;Nuevo;22/10/2023
+757;Felipe Rentería;felipe.renteria757@mail.com;B/manga;48;Regular;15/07/2023
+1246;Carlos Ramírez;carlos.ramirez1246@mail.com;B/quilla;40;Premium;28/05/2023
+753;Juan López;juan.lopez753@mail.com;Bogota D.C.;55;Regular;10/02/2022
+870;CAMILA MARTÍNEZ               ;camila.martinez870@mail.com;bogota;35;Regular;7/07/2024
+482;Diego Vargas;diego.vargas482@mail.com;Bogotá;27;Regular;6/09/2024
+530;Natalia Hernández;natalia.hernandez530@mail.com;CALI;21;;20/07/2023
+1189;Sebastián Moreno;sebastian.moreno1189@mail.com;MEDELLIN;;Nuevo;22/06/2023
+860;Mariana López;mariana.lopez860@mail.com;Medellín;48;Nuevo;17/06/2024
+1141;Natalia López;natalia.lopez1141@mail.com;barranquilla;28;Regular;13/08/2023
+234;MARIANA MOSQUERA              ;mariana.mosquera234@mail.com;medellin;47;Regular;18/07/2023
+652;Isabella Hernández;;Medellín;34;Premium;11/02/2023
+197;Andrés Torres;andres.torres197@mail.com;Medellin ;33;Regular;31/05/2023
+585;Laura Martínez;laura.martinez585@mail.com;Cali ;54;Nuevo;27/11/2023
+1493;Camila López;camila.lopez1493@mail.com;bogota;38;Nuevo;23/09/2024
+82;Laura López;laura.lopez82@mail.com;BOGOTA;18;Nuevo;10/08/2022
+1446;Camila Gómez;camila.gomez1446@mail.com;Bogotá;18;Regular;10/10/2023
+951;Juan Mosquera;;Cali ;37;Premium;21/07/2023
+1191;Laura Jiménez;laura.jimenez1191@mail.com;B/manga;42;Regular;10/12/2022
+112;Mariana Martínez;mariana.martinez112@mail.com;B/quilla;35;Regular;7/06/2022
+1315;Natalia López;natalia.lopez1315@mail.com;Medellín;41;Regular;21/04/2023
+865;Diego Rentería;diego.renteria865@mail.com;Cali ;48;;31/05/2024
+1305;Sebastián Martínez;sebastian.martinez1305@mail.com;Medellín;43;Regular;25/05/2023
+417;Carlos García;correo_invalido.com;cali;47;Nuevo;30/10/2023
+1304;Natalia Gómez;natalia.gomez1304@mail.com;cali;45;Regular;17/01/2024
+1477;MATEO TORRES                  ;mateo.torres1477@mail.com;Cali ;31;Nuevo;5/02/2024
+1290;Sebastián Mosquera;sebastian.mosquera1290@mail.com;bogota;43;Regular;26/12/2022
+311;Isabella López;isabella.lopez311@mail.com;MEDELLIN;33;Regular;21/05/2023
+783;Juan Hernández;;BOGOTA;29;Nuevo;1/01/2022
+423;Mariana Mosquera;mariana.mosquera423@mail.com;bogota;39;Regular;13/06/2023
+567;Santiago Jiménez;santiago.jimenez567@mail.com;bogota;50;Regular;31/07/2022
+465;Camila Mosquera;camila.mosquera465@mail.com;barranquilla;35;Regular;22/02/2022
+1282;Felipe Cano;felipe.cano1282@mail.com;MEDELLIN;46;Nuevo;21/07/2022
+406;Sofía López;sofia.lopez406@mail.com;Bogotá;48;Regular;2/08/2024
+1088;Carlos Hernández;carlos.hernandez1088@mail.com;medellin;44;Regular;13/08/2023
+1285;Laura Cano;laura.cano1285@mail.com;medellin;-1;Regular;22/09/2022
+1056;Carlos Gómez;carlos.gomez1056@mail.com;cali;31;Nuevo;6/05/2024
+440;Laura López;laura.lopez440@mail.com;MEDELLIN;28;Regular;24/05/2022
+77;Andrés Díaz;andres.diaz77@mail.com;barranquilla;39;Nuevo;15/07/2024
+888;Santiago Zapata;santiago.zapata888@mail.com;MEDELLIN;32;Regular;15/04/2024
+535;Sebastián Zapata;sebastian.zapata535@mail.com;Medellín;49;;23/03/2024
+781;Natalia Rentería;natalia.renteria781@mail.com;Bogotá;30;Nuevo;27/09/2023
+1252;Laura Gómez;laura.gomez1252@mail.com;B/quilla;38;Regular;19/06/2022
+1314;Diego Zapata;diego.zapata1314@mail.com;medellin;51;Nuevo;8/07/2024
+1193;Valentina Cano;valentina.cano1193@mail.com;CARTAGENA;46;Regular;19/09/2024
+1037;Natalia Hernández;natalia.hernandez1037@mail.com;barranquilla;25;Regular;10/07/2023
+799;Andrés López;andres.lopez799@mail.com;MEDELLIN;58;Regular;19/03/2022
+1114;Daniela Vargas;daniela.vargas1114@mail.com;B/quilla;18;Regular;8/07/2023
+255;Isabella Moreno;isabella.moreno255@mail.com;BOGOTA;22;Nuevo;5/06/2022
+323;SEBASTIÁN GARCÍA              ;sebastian.garcia323@mail.com;bogota;47;Regular;30/01/2022
+1125;Diego Cano;diego.cano1125@mail.com;cali;24;Premium;21/08/2022
+1166;Juan Díaz;juan.diaz1166@mail.com;CARTAGENA;38;Regular;9/03/2022
+1099;Camila Zapata;camila.zapata1099@mail.com;bucaramanga;18;Regular;27/10/2022
+705;Valentina Torres;valentina.torres705@mail.com;Bogotá;49;Regular;16/03/2023
+571;Carlos López;carlos.lopez571@mail.com;Cartagena;34;Regular;3/03/2022
+889;Camila Zapata;camila.zapata889@mail.com;barranquilla;44;Regular;20/06/2024
+366;Sofía Ramírez;sofia.ramirez366@mail.com;CARTAGENA;46;Premium;26/05/2023
+964;Santiago Vargas;santiago.vargas964@mail.com;Cali ;49;Nuevo;2/02/2022
+87;Juan Mosquera;juan.mosquera87@mail.com;BOGOTA;48;Regular;6/04/2024
+1463;Camila Zapata;camila.zapata1463@mail.com;medellin;51;Regular;3/06/2024
+266;Sebastián Cano;sebastian.cano266@mail.com;medellin;41;Regular;14/12/2023
+288;Sebastián Gómez;sebastian.gomez288@mail.com;cali;50;Nuevo;8/06/2023
+1235;Isabella Torres;isabella.torres1235@mail.com;MEDELLIN;22;Regular;20/02/2024
+359;Juan Díaz;juan.diaz359@mail.com;medellin;52;Premium;6/04/2022
+454;Camila Torres;camila.torres454@mail.com;Pereira;57;;24/02/2022
+1434;Sofía Ramírez;sofia.ramirez1434@mail.com;Bucaramanga;39;Regular;15/06/2022
+562;Camila Díaz;camila.diaz562@mail.com;Medellin ;38;Regular;26/05/2023
+1435;Andrés Rentería;;CALI;34;Regular;28/12/2022
+773;Camila García;camila.garcia773@mail.com;Barranquilla;0;Nuevo;5/05/2022
+222;Mateo Jiménez;mateo.jimenez222@mail.com;MEDELLIN;24;Regular;15/04/2023
+114;Mateo Jiménez;mateo.jimenez114@mail.com;Bogota D.C.;36;Regular;29/10/2023
+603;Felipe Martínez;felipe.martinez603@mail.com;CARTAGENA;37;Premium;30/06/2022
+614;Laura Cano;laura.cano614@mail.com;cali;26;Nuevo;21/10/2022
+175;Felipe Jiménez;felipe.jimenez175@mail.com;B/quilla;33;Regular;12/09/2024
+1113;Santiago Martínez;santiago.martinez1113@mail.com;Bogotá;52;Regular;27/01/2023
+1354;Natalia Gómez;natalia.gomez1354@mail.com;BOGOTA;20;Regular;6/07/2022
+1081;Natalia Ramírez;natalia.ramirez1081@mail.com;MEDELLIN;30;Regular;17/07/2022
+1211;Sebastián Gómez;sebastian.gomez1211@mail.com;Pereira;32;Nuevo;28/08/2022
+19;DIEGO TORRES                  ;diego.torres19@mail.com;Medellín;48;Nuevo;25/08/2022
+1034;ANDRÉS MARTÍNEZ               ;andres.martinez1034@mail.com;Medellin ;27;;27/02/2023
+286;Carlos López;carlos.lopez286@mail.com;Cartagena;29;Nuevo;31/05/2023
+916;MATEO TORRES                  ;mateo.torres916@mail.com;Medellín;35;Regular;3/03/2022
+1011;Daniela López;daniela.lopez1011@mail.com;bogota;34;Premium;7/11/2023
+1232;Felipe Díaz;felipe.diaz1232@mail.com;Bogota D.C.;30;Nuevo;29/04/2022
+32;SANTIAGO RODRÍGUEZ            ;santiago.rodriguez32@mail.com;Medellin ;49;Regular;1/03/2024
+1220;Mateo Martínez;mateo.martinez1220@mail.com;cali;47;Premium;12/01/2024
+211;Daniela Hernández;daniela.hernandez211@mail.com;barranquilla;45;Nuevo;21/09/2022
+830;Camila Martínez;camila.martinez830@mail.com;BOGOTA;41;Regular;1/10/2023
+1419;Diego Mosquera;;Medellín;26;Nuevo;6/12/2023
+1119;Felipe Moreno;felipe.moreno1119@mail.com;CARTAGENA;54;Regular;15/01/2022
+1344;Sebastián Torres;sebastian.torres1344@mail.com;Medellin ;27;Regular;30/06/2022
+1157;Juan Rodríguez;juan.rodriguez1157@mail.com;Bogota D.C.;27;Nuevo;13/01/2023
+985;Sebastián Hernández;sebastian.hernandez985@mail.com;Cartagena;33;Nuevo;15/05/2022
+944;Mateo López;mateo.lopez944@mail.com;BOGOTA;31;Nuevo;15/01/2022
+1359;JUAN JIMÉNEZ                  ;juan.jimenez1359@mail.com;Barranquilla;;Regular;14/10/2022
+189;SANTIAGO ZAPATA               ;santiago.zapata189@mail.com;cali;28;Nuevo;12/02/2022
+414;VALENTINA RENTERÍA            ;valentina.renteria414@mail.com;bogota;35;Nuevo;16/09/2024
+989;Santiago Díaz;santiago.diaz989@mail.com;MEDELLIN;50;Regular;13/06/2023
+528;Valentina Zapata;valentina.zapata528@mail.com;BOGOTA;41;Regular;13/02/2022
+742;Mariana Moreno;mariana.moreno742@mail.com;Medellín;38;Regular;9/08/2024
+416;ISABELLA DÍAZ                 ;isabella.diaz416@mail.com;medellin;54;Nuevo;4/08/2024
+1138;Andrés Jiménez;andres.jimenez1138@mail.com;Medellín;41;Nuevo;3/05/2024
+84;Diego Ramírez;diego.ramirez84@mail.com;Medellín;18;Nuevo;21/11/2022
+708;Sebastián Mosquera;sebastian.mosquera708@mail.com;BOGOTA;22;Nuevo;2/11/2022
+49;Isabella Torres;isabella.torres49@mail.com;bogota;54;Nuevo;15/04/2023
+1322;Daniela Mosquera;daniela.mosquera1322@mail.com;cali;39;Nuevo;7/01/2023
+156;ISABELLA LÓPEZ                ;isabella.lopez156@mail.com;Bogota D.C.;19;Nuevo;24/11/2022
+1101;Mateo Mosquera;mateo.mosquera1101@mail.com;BOGOTA;34;Regular;31/03/2024
+1174;Valentina López;valentina.lopez1174@mail.com;BOGOTA;23;Regular;19/01/2022
+439;JUAN ZAPATA                   ;juan.zapata439@mail.com;medellin;53;Regular;11/03/2022
+1084;Sofía Moreno;sofia.moreno1084@mail.com;Medellin ;49;Nuevo;7/03/2022
+853;Carlos Jiménez;carlos.jimenez853@mail.com;Medellin ;25;Regular;12/12/2022
+1266;Camila Díaz;camila.diaz1266@mail.com;B/manga;27;Regular;14/08/2022
+433;Diego Mosquera;diego.mosquera433@mail.com;barranquilla;23;Nuevo;28/02/2023
+1176;Andrés Vargas;andres.vargas1176@mail.com;BOGOTA;27;Nuevo;25/01/2022
+180;Sofía Díaz;sofia.diaz180@mail.com;Bogotá;35;Nuevo;10/10/2022
+1369;Carlos Mosquera;carlos.mosquera1369@mail.com;bucaramanga;32;Premium;17/01/2024
+1284;Mariana Mosquera;mariana.mosquera1284@mail.com;bogota;31;Nuevo;31/01/2024
+577;NATALIA TORRES                ;;pereira;45;Regular;17/06/2023
+545;DIEGO GARCÍA                  ;;pereira;31;Regular;21/02/2023
+862;Natalia Rentería;natalia.renteria862@mail.com;Medellin ;21;Premium;27/12/2023
+364;Natalia Hernández;natalia.hernandez364@mail.com;BOGOTA;33;Nuevo;10/08/2023
+1212;Mariana Rodríguez;mariana.rodriguez1212@mail.com;medellin;37;Regular;23/11/2023
+1234;Felipe López;felipe.lopez1234@mail.com;BOGOTA;50;Nuevo;21/04/2023
+347;Carlos Ramírez;carlos.ramirez347@mail.com;Bogota D.C.;47;Premium;29/09/2022
+1118;Sebastián Rodríguez;sebastian.rodriguez1118@mail.com;CARTAGENA;19;Nuevo;28/07/2024
+494;Sebastián Moreno;sebastian.moreno494@mail.com;MEDELLIN;;Regular;6/04/2022
+721;Valentina Zapata;valentina.zapata721@mail.com;Bogotá;38;Premium;11/11/2022
+693;Natalia García;natalia.garcia693@mail.com;Barranquilla;29;Premium;3/08/2022
+1331;Mateo Cano;mateo.cano1331@mail.com;MEDELLIN;47;Regular;30/07/2024
+621;Laura Rentería;laura.renteria621@mail.com;medellin;32;Regular;1/05/2023
+599;ISABELLA RENTERÍA             ;isabella.renteria599@mail.com;medellin;;Nuevo;24/03/2022
+1086;Diego Díaz;correo_invalido.com;Bogotá;44;Nuevo;16/03/2022
+244;Isabella Rodríguez;isabella.rodriguez244@mail.com;pereira;38;Regular;23/07/2022
+850;Sebastián Díaz;sebastian.diaz850@mail.com;medellin;32;Regular;29/02/2024
+568;Santiago Cano;santiago.cano568@mail.com;pereira;33;;1/07/2023
+650;Diego Mosquera;diego.mosquera650@mail.com;Medellin ;28;Regular;30/01/2022
+807;Sofía Hernández;sofia.hernandez807@mail.com;BOGOTA;35;Nuevo;17/04/2023
+940;SOFÍA GÓMEZ                   ;sofia.gomez940@mail.com;Barranquilla;48;Regular;16/11/2023
+848;Camila Rentería;camila.renteria848@mail.com;CARTAGENA;52;Nuevo;23/10/2022
+436;Juan Martínez;correo_invalido.com;medellin;37;Regular;8/06/2022
+1462;Andrés Ramírez;andres.ramirez1462@mail.com;Pereira;45;Regular;5/04/2023
+576;Andrés Ramírez;andres.ramirez576@mail.com;BOGOTA;48;Regular;26/04/2024
+309;ANDRÉS GÓMEZ                  ;andres.gomez309@mail.com;BOGOTA;51;Regular;15/04/2022
+431;Juan Gómez;juan.gomez431@mail.com;Cali ;37;Nuevo;2/12/2022
+931;Sofía Martínez;sofia.martinez931@mail.com;cartagena;40;Regular;27/03/2022
+399;Daniela Jiménez;daniela.jimenez399@mail.com;Medellin ;30;Nuevo;6/05/2024
+424;Sebastián Ramírez;sebastian.ramirez424@mail.com;Bogota D.C.;22;Nuevo;10/05/2022
+371;Andrés Rodríguez;andres.rodriguez371@mail.com;Bogotá;35;Regular;11/03/2022
+55;Mateo Torres;mateo.torres55@mail.com;Medellín;37;Regular;11/09/2023
+1215;Juan Díaz;juan.diaz1215@mail.com;cartagena;42;Premium;1/06/2023
+1280;Diego Rodríguez;diego.rodriguez1280@mail.com;Medellin ;45;;5/08/2023
+600;Isabella López;isabella.lopez600@mail.com;medellin;47;Nuevo;19/12/2023
+313;Juan Moreno;juan.moreno313@mail.com;barranquilla;55;Regular;7/04/2022
+974;Mateo López;mateo.lopez974@mail.com;Bogota D.C.;36;Regular;20/01/2023
+1197;Felipe Martínez;felipe.martinez1197@mail.com;cartagena;52;Premium;29/12/2023
+110;Felipe Martínez;felipe.martinez110@mail.com;Bogota D.C.;38;;21/01/2022
+882;Diego Torres;diego.torres882@mail.com;MEDELLIN;52;Regular;22/03/2022
+728;Juan Cano;juan.cano728@mail.com;Medellin ;36;Premium;16/05/2023
+101;Diego García;diego.garcia101@mail.com;bucaramanga;54;Regular;12/05/2022
+501;Juan Cano;juan.cano501@mail.com;cartagena;33;Regular;8/10/2023
+706;Sebastián Rentería;sebastian.renteria706@mail.com;cali;25;Premium;14/07/2023
+1417;Isabella Vargas;isabella.vargas1417@mail.com;Medellín;28;Nuevo;5/11/2022
+267;Mateo Díaz;mateo.diaz267@mail.com;Pereira;50;Regular;28/05/2024
+715;Natalia Gómez;natalia.gomez715@mail.com;Bucaramanga;42;Regular;20/02/2022
+297;Diego Zapata;diego.zapata297@mail.com;cali;25;Regular;21/05/2024
+875;Felipe Jiménez;felipe.jimenez875@mail.com;BOGOTA;56;Regular;3/07/2024
+462;Valentina Zapata;valentina.zapata462@mail.com;BOGOTA;30;Regular;29/03/2022
+1122;Juan Ramírez;juan.ramirez1122@mail.com;Pereira;23;Regular;5/06/2023
+1036;Felipe Zapata;felipe.zapata1036@mail.com;cali;23;Nuevo;26/03/2024
+1182;Natalia Gómez;natalia.gomez1182@mail.com;Cartagena;58;Regular;8/05/2022
+378;Felipe Cano;felipe.cano378@mail.com;bogota;30;Regular;13/05/2023
+287;Valentina López;valentina.lopez287@mail.com;bogota;18;Regular;14/12/2023
+1482;Camila Rodríguez;camila.rodriguez1482@mail.com;medellin;37;Regular;9/06/2023
+768;Mateo Jiménez;mateo.jimenez768@mail.com;Bogota D.C.;29;Nuevo;26/05/2023
+127;Juan Vargas;juan.vargas127@mail.com;bogota;38;Nuevo;10/08/2022
+328;Camila Zapata;camila.zapata328@mail.com;Bogota D.C.;33;Regular;22/01/2023
+293;Carlos Hernández;carlos.hernandez293@mail.com;medellin;55;Regular;13/01/2024
+788;Isabella Mosquera;isabella.mosquera788@mail.com;barranquilla;18;Regular;18/01/2023
+765;ANDRÉS GÓMEZ                  ;andres.gomez765@mail.com;CALI;42;Regular;20/02/2022
+1008;Sofía Vargas;sofia.vargas1008@mail.com;B/manga;;Regular;15/06/2023
+356;Carlos Mosquera;carlos.mosquera356@mail.com;PEREIRA;29;Nuevo;8/04/2024
+1256;Juan Mosquera;juan.mosquera1256@mail.com;Barranquilla;23;Regular;15/07/2022
+171;Juan Rentería;juan.renteria171@mail.com;Bogota D.C.;52;Regular;20/03/2022
+890;Daniela Mosquera;daniela.mosquera890@mail.com;Medellín;34;Nuevo;7/10/2022
+1156;Sebastián Vargas;sebastian.vargas1156@mail.com;bucaramanga;41;Regular;12/01/2024
+987;Sebastián López;sebastian.lopez987@mail.com;B/quilla;18;Nuevo;7/04/2023
+817;Camila Gómez;camila.gomez817@mail.com;Medellín;42;Premium;11/11/2023
+1306;Isabella Zapata;isabella.zapata1306@mail.com;MEDELLIN;38;Nuevo;20/01/2022
+210;Mariana López;mariana.lopez210@mail.com;Bogota D.C.;21;Regular;27/08/2023
+1192;Daniela Vargas;daniela.vargas1192@mail.com;Bogotá;58;Premium;7/08/2024
+549;Sofía Rentería;sofia.renteria549@mail.com;Medellin ;55;Regular;3/01/2024
+141;Carlos Jiménez;carlos.jimenez141@mail.com;barranquilla;46;Regular;25/09/2023
+1111;Isabella Zapata;isabella.zapata1111@mail.com;bucaramanga;23;Premium;22/07/2022
+1032;VALENTINA RENTERÍA            ;valentina.renteria1032@mail.com;Cali ;46;Nuevo;27/05/2023
+819;Isabella Mosquera;isabella.mosquera819@mail.com;Bogota D.C.;42;Regular;19/08/2022
+1224;ISABELLA RAMÍREZ              ;isabella.ramirez1224@mail.com;BOGOTA;35;Nuevo;26/06/2023
+723;Diego Rodríguez;diego.rodriguez723@mail.com;bogota;34;Premium;10/09/2023
+701;Sofía Hernández;sofia.hernandez701@mail.com;Medellín;41;Regular;16/03/2023
+651;Mateo Hernández;mateo.hernandez651@mail.com;cali;41;Regular;25/03/2024
+200;Carlos Zapata;carlos.zapata200@mail.com;barranquilla;26;Nuevo;11/10/2022
+939;Mateo Mosquera;mateo.mosquera939@mail.com;Bogotá;31;Nuevo;13/09/2022
+1277;Isabella Díaz;isabella.diaz1277@mail.com;cali;72;Nuevo;4/04/2024
+745;Mariana Jiménez;mariana.jimenez745@mail.com;Bogotá;34;Regular;19/08/2023
+1064;Felipe Ramírez;felipe.ramirez1064@mail.com;bogota;25;Regular;22/12/2022
+731;Felipe Moreno;felipe.moreno731@mail.com;Bogota D.C.;45;Nuevo;15/11/2022
+11;Sofía Hernández;sofia.hernandez11@mail.com;MEDELLIN;38;Regular;8/01/2023
+148;Santiago Moreno;santiago.moreno148@mail.com;Barranquilla;41;Regular;1/02/2022
+1086;Diego Díaz;correo_invalido.com;Bogotá;44;Nuevo;16/03/2022
+283;Isabella Rodríguez;isabella.rodriguez283@mail.com;Medellin ;46;Nuevo;22/04/2024
+292;Daniela Cano;daniela.cano292@mail.com;Bogota D.C.;34;Premium;13/09/2023
+583;Juan Hernández;juan.hernandez583@mail.com;CALI;36;Regular;1/06/2023
+1047;Santiago Rentería;santiago.renteria1047@mail.com;PEREIRA;37;;3/12/2023
+130;Isabella Martínez;isabella.martinez130@mail.com;BOGOTA;46;Regular;7/03/2023
+324;Natalia Cano;natalia.cano324@mail.com;Cali ;20;Nuevo;20/04/2023
+818;Juan Ramírez;juan.ramirez818@mail.com;B/quilla;150;Nuevo;27/03/2023
+523;Santiago Moreno;santiago.moreno523@mail.com;medellin;;Nuevo;22/09/2024
+592;Natalia Hernández;;Cartagena;40;Nuevo;17/09/2022
+670;Valentina Zapata;valentina.zapata670@mail.com;BOGOTA;33;Regular;25/06/2023
+1453;Camila Cano;camila.cano1453@mail.com;Medellín;31;Regular;5/01/2023
+694;Carlos López;carlos.lopez694@mail.com;Medellín;37;Regular;15/08/2023
+1427;Isabella Vargas;isabella.vargas1427@mail.com;CALI;29;Nuevo;30/07/2022
+159;Sofía Mosquera;sofia.mosquera159@mail.com;Bogotá;150;Regular;28/09/2023
+618;Daniela Díaz;daniela.diaz618@mail.com;Medellin ;33;Nuevo;31/01/2023
+998;Andrés Cano;;MEDELLIN;41;Regular;15/07/2022
+1104;Valentina Vargas;valentina.vargas1104@mail.com;B/quilla;39;Nuevo;15/12/2023
+196;Juan Moreno;juan.moreno196@mail.com;BOGOTA;24;Regular;7/12/2023
+1278;Mariana Cano;mariana.cano1278@mail.com;Bogotá;41;Regular;22/12/2023
+1388;Andrés Gómez;andres.gomez1388@mail.com;B/manga;30;Regular;30/06/2024
+411;Valentina Gómez;valentina.gomez411@mail.com;Medellín;42;Premium;16/02/2022
+97;Santiago Moreno;santiago.moreno97@mail.com;Medellin ;20;Regular;7/10/2023
+615;Isabella Jiménez;isabella.jimenez615@mail.com;medellin;35;Premium;7/11/2022
+157;Valentina Mosquera;valentina.mosquera157@mail.com;medellin;48;Nuevo;14/03/2024
+420;Sofía Díaz;sofia.diaz420@mail.com;pereira;64;Regular;31/01/2023
+1416;MARIANA TORRES                ;mariana.torres1416@mail.com;Medellin ;33;Regular;8/08/2023
+478;Camila Hernández;camila.hernandez478@mail.com;B/manga;36;Regular;17/09/2024
+1346;Carlos Torres;carlos.torres1346@mail.com;cali;44;Nuevo;6/09/2023
+681;Felipe Jiménez;felipe.jimenez681@mail.com;barranquilla;43;Regular;23/04/2023
+988;Andrés Rodríguez;;CARTAGENA;50;Premium;24/05/2023
+448;Carlos Cano;carlos.cano448@mail.com;Bucaramanga;20;Nuevo;16/07/2022
+179;Natalia Cano;natalia.cano179@mail.com;Cartagena;59;Premium;13/03/2023
+391;Felipe Martínez;felipe.martinez391@mail.com;Medellín;;Regular;2/08/2022
+1328;Juan Zapata;juan.zapata1328@mail.com;Medellin ;30;Regular;31/05/2022
+894;Carlos López;carlos.lopez894@mail.com;Medellin ;41;Regular;28/04/2022
+1279;Camila Ramírez;camila.ramirez1279@mail.com;Medellin ;21;Nuevo;28/05/2022
+1472;Felipe Rodríguez;felipe.rodriguez1472@mail.com;Cali ;58;Premium;8/10/2022
+1074;Sofía Ramírez;sofia.ramirez1074@mail.com;cartagena;31;Nuevo;28/06/2024
+669;Natalia Cano;correo_invalido.com;BOGOTA;33;Premium;13/04/2023
+1272;Juan Rodríguez;juan.rodriguez1272@mail.com;barranquilla;31;Nuevo;4/07/2024
+1143;Natalia López;natalia.lopez1143@mail.com;Cali ;28;Nuevo;25/06/2024
+902;CAMILA VARGAS                 ;camila.vargas902@mail.com;Barranquilla;51;Regular;25/07/2022
+1089;Isabella Zapata;;bogota;55;Regular;2/06/2023
+295;Sofía Torres;sofia.torres295@mail.com;bucaramanga;18;Regular;8/02/2022
+835;Diego Díaz;diego.diaz835@mail.com;bogota;33;Regular;16/09/2024
+919;Daniela García;daniela.garcia919@mail.com;medellin;49;Premium;15/01/2024
+89;Mariana Mosquera;mariana.mosquera89@mail.com;BOGOTA;18;Regular;11/04/2022
+42;Mariana López;correo_invalido.com;MEDELLIN;37;Premium;28/07/2024
+1327;Isabella Hernández;isabella.hernandez1327@mail.com;bogota;26;Regular;15/08/2022
+632;Andrés Zapata;andres.zapata632@mail.com;barranquilla;36;Regular;29/02/2024
+695;Juan Moreno;juan.moreno695@mail.com;cali;43;Nuevo;29/05/2022
+1429;Daniela Martínez;daniela.martinez1429@mail.com;Bogotá;56;;29/10/2023
+1443;Natalia Rentería;natalia.renteria1443@mail.com;CARTAGENA;36;Premium;12/07/2024
+1461;Mariana Cano;mariana.cano1461@mail.com;B/quilla;52;Premium;25/03/2023
+291;Mariana Vargas;;B/quilla;23;Regular;7/08/2024
+865;Diego Rentería;diego.renteria865@mail.com;Cali ;48;;31/05/2024
+627;Andrés García;andres.garcia627@mail.com;Bogotá;28;Regular;26/03/2023
+349;Valentina Díaz;valentina.diaz349@mail.com;BOGOTA;29;Premium;7/03/2022
+598;Mariana Mosquera;;BOGOTA;46;Regular;2/01/2023
+1454;Santiago Ramírez;santiago.ramirez1454@mail.com;Bucaramanga;36;Premium;21/06/2023
+1168;LAURA ZAPATA                  ;laura.zapata1168@mail.com;Medellin ;42;Nuevo;20/04/2023
+874;Juan Ramírez;juan.ramirez874@mail.com;MEDELLIN;43;Regular;15/04/2022
+679;Sofía Moreno;sofia.moreno679@mail.com;Medellín;19;Regular;3/11/2023
+459;Diego Moreno;diego.moreno459@mail.com;CARTAGENA;21;Regular;25/08/2024
+376;Juan Gómez;juan.gomez376@mail.com;Barranquilla;999;Regular;12/10/2023
+334;Diego Gómez;diego.gomez334@mail.com;medellin;34;Nuevo;3/06/2023
+1313;MARIANA LÓPEZ                 ;mariana.lopez1313@mail.com;CALI;53;Regular;5/07/2023
+1362;Juan Cano;juan.cano1362@mail.com;Bogota D.C.;34;Premium;5/11/2022
+1201;Natalia Cano;natalia.cano1201@mail.com;Cali ;43;Nuevo;12/07/2023
+713;Felipe Vargas;felipe.vargas713@mail.com;CARTAGENA;31;Nuevo;20/08/2024
+1431;Mateo Martínez;mateo.martinez1431@mail.com;Cali ;34;Nuevo;15/05/2024
+597;SEBASTIÁN ZAPATA              ;;Medellín;32;Regular;2/12/2022
+329;Valentina Vargas;valentina.vargas329@mail.com;bucaramanga;34;Nuevo;6/07/2023
+319;Carlos Martínez;carlos.martinez319@mail.com;BOGOTA;;Regular;24/11/2023
+1188;Sebastián Vargas;sebastian.vargas1188@mail.com;cali;47;;23/08/2022
+1005;Valentina Rodríguez;valentina.rodriguez1005@mail.com;MEDELLIN;30;Nuevo;2/06/2022
+13;FELIPE JIMÉNEZ                ;felipe.jimenez13@mail.com;CALI;22;Nuevo;27/04/2023
+172;Juan Vargas;juan.vargas172@mail.com;cali;40;Regular;16/03/2023
+261;Mariana Ramírez;mariana.ramirez261@mail.com;bogota;46;Regular;23/12/2022
+866;Felipe Gómez;felipe.gomez866@mail.com;Cali ;34;Nuevo;1/12/2023
+908;Valentina Jiménez;valentina.jimenez908@mail.com;bogota;21;Regular;7/09/2023
+1495;Laura Rentería;laura.renteria1495@mail.com;Cali ;38;Regular;24/01/2022
+139;Andrés Martínez;correo_invalido.com;medellin;38;Regular;11/03/2024
+550;Isabella Moreno;;Bogota D.C.;37;Nuevo;7/03/2024
+1378;Mariana Cano;mariana.cano1378@mail.com;Bogota D.C.;33;Regular;24/10/2022
+893;Sofía Vargas;sofia.vargas893@mail.com;bogota;35;Nuevo;19/07/2024
+821;Camila Gómez;camila.gomez821@mail.com;Medellín;21;Premium;28/10/2023
+559;Mariana Ramírez;mariana.ramirez559@mail.com;Medellín;36;Regular;10/10/2023
+140;Laura García;laura.garcia140@mail.com;B/quilla;35;Regular;20/04/2024
+1348;Felipe Ramírez;felipe.ramirez1348@mail.com;MEDELLIN;36;Regular;17/08/2022
+1233;Carlos Cano;carlos.cano1233@mail.com;CALI;40;Regular;22/01/2023
+225;Felipe Díaz;felipe.diaz225@mail.com;BOGOTA;45;Premium;6/06/2024
+619;Camila Díaz;camila.diaz619@mail.com;MEDELLIN;34;Premium;1/03/2023
+410;Camila Zapata;camila.zapata410@mail.com;Bucaramanga;18;Regular;10/03/2022
+326;Santiago Cano;santiago.cano326@mail.com;medellin;37;Regular;15/05/2024
+300;Camila Díaz;camila.diaz300@mail.com;cali;29;Nuevo;12/07/2022
+941;Felipe Hernández;felipe.hernandez941@mail.com;Pereira;35;Premium;14/04/2023
+1487;Valentina Jiménez;valentina.jimenez1487@mail.com;Medellín;42;Premium;16/01/2024
+707;Camila Martínez;camila.martinez707@mail.com;barranquilla;32;Premium;16/04/2023
+1432;Valentina Moreno;valentina.moreno1432@mail.com;Medellín;40;Regular;1/06/2022
+999;Carlos Rodríguez;carlos.rodriguez999@mail.com;CARTAGENA;36;Premium;26/08/2023
+1227;Juan Martínez;juan.martinez1227@mail.com;barranquilla;45;Regular;10/06/2024
+574;Camila Hernández;camila.hernandez574@mail.com;CARTAGENA;38;Regular;10/11/2022
+504;Diego Torres;diego.torres504@mail.com;CALI;32;Regular;24/12/2022
+606;Sofía García;sofia.garcia606@mail.com;barranquilla;38;Regular;2/07/2023
+803;Sofía Vargas;;Bogota D.C.;28;Nuevo;7/05/2023
+4;Mateo Hernández;mateo.hernandez4@mail.com;Bogota D.C.;18;Regular;27/05/2023
+977;Juan Díaz;juan.diaz977@mail.com;Medellín;51;Regular;7/04/2023
+468;Sebastián Torres;;cartagena;39;Regular;23/08/2022
+322;Juan Rentería;juan.renteria322@mail.com;Bogotá;32;Regular;27/05/2023
+6;Diego López;correo_invalido.com;bogota;51;Regular;27/03/2023
+223;Felipe Moreno;felipe.moreno223@mail.com;Barranquilla;24;Regular;21/03/2024
+548;Sebastián Díaz;sebastian.diaz548@mail.com;Bogota D.C.;29;Nuevo;21/06/2024
+789;Sofía Cano;sofia.cano789@mail.com;medellin;45;Regular;27/05/2023
+40;Isabella Vargas;isabella.vargas40@mail.com;bogota;32;Regular;23/09/2023
+543;Santiago Jiménez;santiago.jimenez543@mail.com;cali;34;Regular;7/09/2024
+243;Juan Torres;juan.torres243@mail.com;Medellín;39;Nuevo;22/04/2024
+137;Sebastián Martínez;sebastian.martinez137@mail.com;bogota;38;Regular;26/05/2022
+1222;Sofía Moreno;sofia.moreno1222@mail.com;CARTAGENA;46;Premium;31/08/2022
+635;Valentina Torres;valentina.torres635@mail.com;Bogotá;36;Nuevo;8/01/2024
+340;Carlos Díaz;carlos.diaz340@mail.com;B/quilla;27;Regular;7/03/2023
+712;Sofía Rentería;sofia.renteria712@mail.com;BOGOTA;23;Regular;6/04/2022
+1098;Mariana Jiménez;mariana.jimenez1098@mail.com;bogota;34;Regular;18/06/2023
+793;Felipe López;felipe.lopez793@mail.com;Cali ;41;Nuevo;1/03/2022
+1407;Andrés Vargas;andres.vargas1407@mail.com;Pereira;56;Regular;18/06/2024
+582;Diego Gómez;diego.gomez582@mail.com;MEDELLIN;35;Regular;19/03/2023
+434;Valentina Zapata;valentina.zapata434@mail.com;CARTAGENA;18;Regular;13/05/2023
+1499;Mateo Ramírez;;PEREIRA;30;Nuevo;1/04/2022
+1430;Mariana Moreno;mariana.moreno1430@mail.com;Cali ;27;Premium;24/06/2022
+377;Felipe López;correo_invalido.com;medellin;25;Regular;9/02/2023
+315;Santiago Cano;santiago.cano315@mail.com;Cartagena;28;Regular;4/04/2023
+443;VALENTINA MOSQUERA            ;valentina.mosquera443@mail.com;Bogota D.C.;47;Regular;27/07/2023
+320;Mariana García;mariana.garcia320@mail.com;cali;45;Regular;30/03/2024
+1035;Juan Rentería;juan.renteria1035@mail.com;Pereira;37;Nuevo;13/05/2023
+837;Mariana Torres;mariana.torres837@mail.com;Cartagena;32;Regular;3/02/2023
+1165;Sofía López;sofia.lopez1165@mail.com;Bogota D.C.;50;Regular;20/11/2022
+425;Laura Hernández;laura.hernandez425@mail.com;Medellín;;Regular;10/05/2022
+554;Andrés Zapata;andres.zapata554@mail.com;CARTAGENA;25;Premium;14/10/2023
+595;Andrés Martínez;andres.martinez595@mail.com;Bucaramanga;37;Nuevo;8/12/2022
+945;VALENTINA VARGAS              ;valentina.vargas945@mail.com;Bogotá;48;Nuevo;17/01/2024
+1335;Sofía Ramírez;sofia.ramirez1335@mail.com;CALI;30;Regular;27/07/2024
+812;Natalia Gómez;natalia.gomez812@mail.com;Medellín;18;Regular;7/01/2022
+1254;MARIANA MORENO                ;mariana.moreno1254@mail.com;Medellín;35;Nuevo;25/12/2023
+922;Sebastián Rentería;sebastian.renteria922@mail.com;MEDELLIN;53;Regular;1/12/2023
+228;Sebastián Vargas;sebastian.vargas228@mail.com;CARTAGENA;28;Regular;10/12/2022
+1300;CAMILA RAMÍREZ                ;camila.ramirez1300@mail.com;Barranquilla;38;Regular;18/02/2024
+856;Diego Hernández;correo_invalido.com;Barranquilla;39;Nuevo;12/09/2024
+1028;Daniela Zapata;daniela.zapata1028@mail.com;Bucaramanga;0;Regular;27/03/2024
+725;Mariana Ramírez;mariana.ramirez725@mail.com;bucaramanga;45;Regular;9/06/2024
+67;Natalia Zapata;natalia.zapata67@mail.com;MEDELLIN;43;Nuevo;23/02/2023
+394;Sebastián Jiménez;sebastian.jimenez394@mail.com;Medellin ;46;Regular;29/07/2022
+580;Juan Martínez;juan.martinez580@mail.com;MEDELLIN;38;Nuevo;1/04/2024
+25;MARIANA VARGAS                ;mariana.vargas25@mail.com;B/quilla;40;Nuevo;8/02/2023
+212;Felipe Torres;felipe.torres212@mail.com;Bogota D.C.;;Regular;8/08/2022
+1194;Felipe Ramírez;felipe.ramirez1194@mail.com;Pereira;18;Nuevo;6/02/2024
+825;Sebastián Jiménez;sebastian.jimenez825@mail.com;Medellin ;45;Premium;11/06/2023
+537;Mateo Vargas;mateo.vargas537@mail.com;B/manga;25;Nuevo;21/08/2024
+963;Diego Torres;diego.torres963@mail.com;MEDELLIN;39;Premium;22/11/2023
+1133;Mariana Cano;mariana.cano1133@mail.com;Bucaramanga;44;Regular;20/03/2023
+86;Felipe Hernández;felipe.hernandez86@mail.com;Bucaramanga;26;Nuevo;24/01/2022
+1481;VALENTINA JIMÉNEZ             ;valentina.jimenez1481@mail.com;CALI;34;Regular;24/09/2024
+273;Valentina Hernández;valentina.hernandez273@mail.com;CALI;44;Premium;2/08/2023
+968;Andrés Moreno;andres.moreno968@mail.com;CALI;21;Premium;12/02/2024
+744;Daniela Gómez;daniela.gomez744@mail.com;medellin;21;Regular;9/03/2024
+1392;Sofía Vargas;correo_invalido.com;PEREIRA;35;Regular;4/04/2023
+631;Felipe Jiménez;felipe.jimenez631@mail.com;MEDELLIN;24;Regular;16/05/2022
+1387;Sofía Cano;sofia.cano1387@mail.com;Medellín;46;Regular;7/11/2023
+1441;Mariana Jiménez;mariana.jimenez1441@mail.com;pereira;30;Regular;4/04/2022
+506;Mateo Martínez;mateo.martinez506@mail.com;bucaramanga;25;Regular;1/05/2024
+274;Carlos Ramírez;carlos.ramirez274@mail.com;Bucaramanga;36;Regular;13/09/2024
+760;Felipe Zapata;felipe.zapata760@mail.com;Bogotá;24;Regular;27/06/2024
+363;SANTIAGO MOSQUERA             ;;Pereira;36;Regular;1/03/2024
+623;VALENTINA VARGAS              ;valentina.vargas623@mail.com;Medellín;43;;11/01/2024
+3;Isabella López;isabella.lopez3@mail.com;Bogota D.C.;29;Regular;15/01/2024
+7;Juan Cano;juan.cano7@mail.com;barranquilla;41;Regular;8/06/2022
+312;Isabella Moreno;isabella.moreno312@mail.com;BOGOTA;23;Regular;31/10/2023
+1030;Andrés Vargas;andres.vargas1030@mail.com;Cali ;32;Nuevo;17/11/2023
+666;Felipe Cano;;medellin;40;Nuevo;31/12/2023
+991;ANDRÉS HERNÁNDEZ              ;andres.hernandez991@mail.com;PEREIRA;36;;26/02/2023
+1129;Sofía Vargas;sofia.vargas1129@mail.com;BOGOTA;30;Premium;8/10/2022
+216;Daniela Cano;daniela.cano216@mail.com;B/quilla;26;Regular;14/03/2023
+1453;Camila Cano;camila.cano1453@mail.com;Medellín;31;Regular;5/01/2023
+28;Diego Martínez;diego.martinez28@mail.com;Bogota D.C.;33;Regular;6/09/2022
+1121;Camila Mosquera;camila.mosquera1121@mail.com;CARTAGENA;31;Regular;26/01/2022
+915;Sebastián Hernández;sebastian.hernandez915@mail.com;bogota;28;Nuevo;12/11/2023
+713;Felipe Vargas;felipe.vargas713@mail.com;CARTAGENA;31;Nuevo;20/08/2024
+639;Mariana Díaz;mariana.diaz639@mail.com;Barranquilla;50;Regular;1/06/2024
+1139;Felipe Martínez;felipe.martinez1139@mail.com;cartagena;20;Premium;26/01/2024
+692;Mariana Ramírez;;Cali ;35;Regular;20/11/2022
+1050;Juan Martínez;juan.martinez1050@mail.com;Bogota D.C.;29;Regular;31/07/2022
+625;Sebastián Jiménez;sebastian.jimenez625@mail.com;Bogota D.C.;35;Regular;23/01/2024
+1146;Mateo Rodríguez;;bucaramanga;19;Regular;11/09/2023
+257;Isabella Hernández;isabella.hernandez257@mail.com;Medellin ;31;Regular;24/05/2022
+26;Isabella Rodríguez;isabella.rodriguez26@mail.com;Medellín;58;Regular;30/03/2022
+337;Carlos Zapata;carlos.zapata337@mail.com;Medellin ;28;Premium;23/01/2023
+573;Daniela Ramírez;;medellin;40;Regular;19/10/2023
+48;Natalia Mosquera;natalia.mosquera48@mail.com;B/quilla;51;Regular;28/03/2024
+107;Mariana Martínez;mariana.martinez107@mail.com;pereira;37;Nuevo;22/05/2023
+350;Valentina Martínez;valentina.martinez350@mail.com;Barranquilla;49;Nuevo;27/07/2022
+56;Camila Martínez;camila.martinez56@mail.com;Barranquilla;38;Nuevo;20/03/2022
+1178;Santiago Cano;santiago.cano1178@mail.com;Cartagena;22;Regular;27/05/2023
+214;Mateo Jiménez;mateo.jimenez214@mail.com;bucaramanga;18;Nuevo;15/03/2024
+121;Mateo García;mateo.garcia121@mail.com;medellin;34;Regular;25/07/2024
+918;Mariana García;mariana.garcia918@mail.com;bogota;53;Nuevo;25/03/2023
+1158;Diego García;diego.garcia1158@mail.com;Cali ;37;Nuevo;20/04/2024
+73;Mateo Jiménez;mateo.jimenez73@mail.com;Cali ;19;Regular;14/07/2022
+1169;Carlos Gómez;carlos.gomez1169@mail.com;CALI;34;Regular;28/01/2022
+758;Laura Moreno;laura.moreno758@mail.com;B/quilla;30;Regular;9/03/2024
+46;Carlos Vargas;carlos.vargas46@mail.com;BOGOTA;-1;Regular;12/11/2023
+1302;Laura Torres;laura.torres1302@mail.com;BOGOTA;40;Regular;9/03/2024
+524;Diego Vargas;diego.vargas524@mail.com;Medellin ;59;Regular;22/06/2022
+917;Sofía Vargas;sofia.vargas917@mail.com;medellin;22;Premium;22/06/2023
+1180;CAMILA HERNÁNDEZ              ;camila.hernandez1180@mail.com;BOGOTA;49;Regular;22/03/2024
+1112;Santiago Cano;santiago.cano1112@mail.com;Cartagena;33;Nuevo;6/05/2022
+839;Camila Rodríguez;camila.rodriguez839@mail.com;cali;27;Nuevo;2/10/2023
+534;Daniela Moreno;daniela.moreno534@mail.com;bogota;33;Regular;8/09/2022
+1170;Natalia Zapata;natalia.zapata1170@mail.com;Bogotá;54;Nuevo;20/04/2024
+604;Valentina Martínez;valentina.martinez604@mail.com;bucaramanga;22;Regular;1/11/2023
+466;Carlos Jiménez;carlos.jimenez466@mail.com;Medellin ;31;Premium;5/08/2023
+1126;Diego Vargas;diego.vargas1126@mail.com;Bogotá;44;Regular;16/09/2022
+1316;Daniela Gómez;daniela.gomez1316@mail.com;CALI;35;Nuevo;11/01/2023
+820;Carlos Rentería;;bucaramanga;19;Regular;27/07/2022
+1000;Sofía Cano;sofia.cano1000@mail.com;Bogotá;22;Regular;11/03/2024
+61;Natalia García;natalia.garcia61@mail.com;PEREIRA;;Nuevo;23/10/2023
+953;Sebastián Gómez;sebastian.gomez953@mail.com;Cali ;39;Nuevo;15/12/2023
+93;Diego Ramírez;diego.ramirez93@mail.com;bucaramanga;34;Nuevo;29/06/2023
+667;Sofía Hernández;sofia.hernandez667@mail.com;bucaramanga;50;Regular;17/04/2022
+742;Mariana Moreno;mariana.moreno742@mail.com;Medellín;38;Regular;9/08/2024
+195;Carlos Martínez;carlos.martinez195@mail.com;cali;30;Regular;30/09/2023
+281;Daniela Rodríguez;daniela.rodriguez281@mail.com;medellin;58;Regular;28/05/2023
+696;Daniela Mosquera;daniela.mosquera696@mail.com;CARTAGENA;33;Nuevo;14/09/2023
+360;Felipe Jiménez;felipe.jimenez360@mail.com;Medellin ;33;Regular;28/06/2024
+520;Sebastián Torres;;bogota;26;Regular;5/09/2023
+1235;Isabella Torres;isabella.torres1235@mail.com;MEDELLIN;22;Regular;20/02/2024
+810;Carlos Díaz;carlos.diaz810@mail.com;Bucaramanga;42;Regular;4/08/2023
+183;Mateo Rodríguez;mateo.rodriguez183@mail.com;barranquilla;45;Nuevo;12/05/2024
+1055;Juan Zapata;juan.zapata1055@mail.com;Bogotá;33;Regular;28/07/2024
+111;Daniela Rentería;daniela.renteria111@mail.com;Medellín;34;Nuevo;20/02/2022
+43;Felipe Gómez;felipe.gomez43@mail.com;BOGOTA;55;Nuevo;6/01/2023
+747;Sofía Vargas;;medellin;43;Regular;9/02/2023
+967;Sebastián García;sebastian.garcia967@mail.com;Cartagena;32;;2/02/2023
+205;MATEO CANO                    ;mateo.cano205@mail.com;bogota;43;Premium;26/07/2024
+1051;Sofía Moreno;sofia.moreno1051@mail.com;Bogotá;;Regular;26/05/2024
+53;ANDRÉS DÍAZ                   ;andres.diaz53@mail.com;BOGOTA;42;Premium;15/05/2023
+546;Camila Zapata;camila.zapata546@mail.com;Medellin ;33;Nuevo;11/11/2022
+69;Juan Cano;juan.cano69@mail.com;bogota;42;Regular;23/12/2022
+1002;Felipe Gómez;felipe.gomez1002@mail.com;CALI;37;Regular;7/12/2022
+904;Natalia Díaz;natalia.diaz904@mail.com;B/manga;29;Premium;17/03/2024
+794;Diego Jiménez;diego.jimenez794@mail.com;bogota;51;Regular;1/02/2022
+184;Felipe Rentería;correo_invalido.com;Bogotá;35;Nuevo;5/10/2023
+138;Camila Vargas;camila.vargas138@mail.com;Bucaramanga;21;Regular;17/11/2023
+1024;Diego Ramírez;diego.ramirez1024@mail.com;Cali ;38;Regular;6/06/2024
+81;Carlos García;carlos.garcia81@mail.com;Bucaramanga;43;Regular;14/01/2022
+1343;JUAN RENTERÍA                 ;juan.renteria1343@mail.com;Bogotá;30;Regular;6/10/2023
+106;Mariana Cano;mariana.cano106@mail.com;Medellin ;35;Regular;9/11/2022
+1198;Carlos Ramírez;carlos.ramirez1198@mail.com;Medellín;36;Nuevo;4/06/2023
+542;Camila Cano;camila.cano542@mail.com;Barranquilla;21;Regular;10/08/2022
+778;Juan Rodríguez;correo_invalido.com;MEDELLIN;44;Nuevo;11/12/2023
+481;Daniela Moreno;daniela.moreno481@mail.com;CARTAGENA;43;Nuevo;31/05/2024
+166;Diego Ramírez;diego.ramirez166@mail.com;CARTAGENA;29;Regular;18/02/2023
+249;Mariana Rentería;mariana.renteria249@mail.com;bogota;33;Nuevo;5/08/2023
+308;SOFÍA TORRES                  ;sofia.torres308@mail.com;bogota;59;Regular;15/06/2023
+447;Andrés Martínez;andres.martinez447@mail.com;MEDELLIN;50;Regular;18/12/2023
+786;Sebastián Mosquera;sebastian.mosquera786@mail.com;Medellín;37;Premium;3/02/2022
+335;Mateo Ramírez;mateo.ramirez335@mail.com;medellin;45;Regular;9/07/2024
+98;Isabella Jiménez;isabella.jimenez98@mail.com;Medellín;50;Regular;20/02/2023
+859;Isabella Moreno;;PEREIRA;53;Regular;11/11/2023
+738;Andrés García;andres.garcia738@mail.com;bogota;50;Premium;14/11/2022
+926;Carlos Díaz;carlos.diaz926@mail.com;barranquilla;29;Regular;26/03/2023
+883;Mateo Cano;mateo.cano883@mail.com;Medellín;42;Nuevo;16/02/2023
+995;Sofía Ramírez;sofia.ramirez995@mail.com;Bucaramanga;25;Nuevo;8/11/2022
+103;Mariana Mosquera;mariana.mosquera103@mail.com;CALI;;Nuevo;1/10/2022
+435;Laura Martínez;laura.martinez435@mail.com;B/quilla;22;Regular;26/10/2023
+75;Isabella Martínez;;Medellín;24;Nuevo;12/06/2023
+1382;Daniela López;daniela.lopez1382@mail.com;medellin;18;Regular;10/02/2022
+925;Santiago Hernández;santiago.hernandez925@mail.com;B/manga;18;Nuevo;8/03/2022
+1401;Diego Díaz;diego.diaz1401@mail.com;Bogota D.C.;48;Nuevo;11/05/2022
+303;Camila Torres;camila.torres303@mail.com;medellin;54;Premium;5/01/2024
+1332;FELIPE RENTERÍA               ;;BOGOTA;25;Regular;15/02/2024
+1301;Mariana Rentería;mariana.renteria1301@mail.com;Pereira;31;Regular;12/11/2023
+1260;Mariana Ramírez;mariana.ramirez1260@mail.com;bogota;38;Premium;27/01/2022
+763;CARLOS RODRÍGUEZ              ;carlos.rodriguez763@mail.com;bogota;28;Regular;21/02/2024
+734;Mariana Martínez;mariana.martinez734@mail.com;Bucaramanga;30;Regular;13/08/2023
+389;Natalia Rodríguez;natalia.rodriguez389@mail.com;cartagena;33;Regular;11/04/2024
+236;Felipe Rentería;felipe.renteria236@mail.com;Barranquilla;27;Nuevo;15/09/2022
+1365;Sofía Gómez;sofia.gomez1365@mail.com;Bogotá;22;Regular;11/03/2024
+268;Andrés Torres;andres.torres268@mail.com;medellin;34;Regular;9/04/2023
+306;Valentina Rodríguez;valentina.rodriguez306@mail.com;CALI;18;Nuevo;6/12/2023
+990;Mariana Hernández;;cali;57;Nuevo;20/12/2023
+118;Valentina Díaz;valentina.diaz118@mail.com;cali;21;Regular;24/07/2024
+1248;Mateo Rentería;mateo.renteria1248@mail.com;Medellín;42;Nuevo;15/06/2022
+674;Juan Rentería;juan.renteria674@mail.com;Medellin ;52;;24/06/2023
+250;Camila Jiménez;camila.jimenez250@mail.com;bogota;34;Premium;26/09/2024
+1221;Isabella Moreno;isabella.moreno1221@mail.com;BOGOTA;35;Nuevo;12/12/2023
+1107;Santiago Díaz;correo_invalido.com;cali;62;Premium;14/11/2022
+72;Santiago Hernández;santiago.hernandez72@mail.com;Cali ;36;Nuevo;16/07/2024
+95;Natalia Jiménez;natalia.jimenez95@mail.com;cartagena;26;Regular;7/05/2023
+1373;Mateo Mosquera;mateo.mosquera1373@mail.com;Medellin ;40;Premium;15/03/2024
+34;SOFÍA LÓPEZ                   ;sofia.lopez34@mail.com;Barranquilla;34;Regular;28/05/2023
+800;Mateo Cano;mateo.cano800@mail.com;B/quilla;63;Premium;20/02/2023
+1392;Sofía Vargas;correo_invalido.com;PEREIRA;35;Regular;4/04/2023
+449;Sofía Rodríguez;sofia.rodriguez449@mail.com;medellin;42;Regular;2/08/2023
+446;Isabella Gómez;isabella.gomez446@mail.com;Bucaramanga;32;Nuevo;6/06/2023
+772;CARLOS HERNÁNDEZ              ;carlos.hernandez772@mail.com;Cali ;21;Nuevo;21/01/2022
+717;Sofía Torres;sofia.torres717@mail.com;Medellin ;18;Regular;13/08/2023
+1151;Andrés Cano;andres.cano1151@mail.com;PEREIRA;32;Nuevo;9/06/2024
+1177;Andrés Zapata;andres.zapata1177@mail.com;Bogota D.C.;48;Regular;6/03/2024
+1351;Camila López;camila.lopez1351@mail.com;Bogotá;38;Nuevo;12/09/2022
+1062;Felipe Hernández;felipe.hernandez1062@mail.com;cali;48;Regular;8/01/2022
+78;Santiago Rentería;santiago.renteria78@mail.com;cartagena;43;Premium;16/12/2022
+85;Isabella Moreno;isabella.moreno85@mail.com;Cali ;45;Regular;10/01/2022
+1299;Sofía Jiménez;sofia.jimenez1299@mail.com;CALI;35;Regular;27/04/2024
+83;Valentina Díaz;valentina.diaz83@mail.com;bogota;49;Nuevo;18/11/2023
+458;Isabella Díaz;isabella.diaz458@mail.com;Medellin ;47;Regular;9/05/2023
+971;Daniela Cano;daniela.cano971@mail.com;bogota;46;Regular;12/07/2023
+677;Sebastián Gómez;sebastian.gomez677@mail.com;Bogotá;33;Regular;2/06/2022
+1485;Laura Jiménez;laura.jimenez1485@mail.com;medellin;50;Regular;31/07/2022
+1350;Sebastián Hernández;sebastian.hernandez1350@mail.com;Bogotá;24;Nuevo;16/08/2023
+437;Sebastián Hernández;sebastian.hernandez437@mail.com;Bogotá;999;Regular;8/07/2022
+771;Isabella Hernández;isabella.hernandez771@mail.com;CALI;31;Nuevo;10/12/2022
+645;MARIANA HERNÁNDEZ             ;mariana.hernandez645@mail.com;Bogotá;30;Regular;26/08/2023
+909;Andrés Torres;andres.torres909@mail.com;bogota;42;Regular;29/01/2022
+1115;Santiago Gómez;santiago.gomez1115@mail.com;Medellin ;42;Regular;29/06/2022
+1229;VALENTINA VARGAS              ;valentina.vargas1229@mail.com;Bogotá;24;Nuevo;21/09/2024
+1152;Sofía Cano;sofia.cano1152@mail.com;BOGOTA;32;Regular;5/07/2023
+405;Mateo Hernández;mateo.hernandez405@mail.com;Cali ;41;Nuevo;24/09/2023
+1342;Valentina Jiménez;valentina.jimenez1342@mail.com;BOGOTA;37;Regular;1/11/2022
+986;Isabella Hernández;isabella.hernandez986@mail.com;Bogotá;18;Nuevo;22/04/2023
+1228;CARLOS RODRÍGUEZ              ;carlos.rodriguez1228@mail.com;Medellín;36;Regular;5/09/2024
+105;Mariana Gómez;mariana.gomez105@mail.com;Medellín;27;Regular;18/03/2022
+610;Diego García;diego.garcia610@mail.com;Medellin ;39;Nuevo;8/04/2024
+1271;Andrés Moreno;andres.moreno1271@mail.com;MEDELLIN;34;Nuevo;27/05/2023
+689;Mateo Torres;mateo.torres689@mail.com;Medellin ;36;Nuevo;1/06/2022
+1001;Mariana Jiménez;mariana.jimenez1001@mail.com;Medellín;53;Regular;2/10/2022
+827;Isabella Hernández;isabella.hernandez827@mail.com;Medellin ;52;Regular;13/11/2022
+984;Isabella Hernández;isabella.hernandez984@mail.com;bogota;43;Regular;8/04/2024
+63;Andrés López;andres.lopez63@mail.com;B/manga;22;Regular;7/05/2023
+282;Mateo Hernández;mateo.hernandez282@mail.com;barranquilla;36;;23/05/2022
+779;Daniela Hernández;daniela.hernandez779@mail.com;cartagena;42;Regular;22/06/2022
+1044;Andrés Ramírez;andres.ramirez1044@mail.com;Medellín;44;Regular;24/04/2023
+239;Daniela Rodríguez;daniela.rodriguez239@mail.com;Bogotá;32;Premium;1/11/2023
+224;Santiago Jiménez;santiago.jimenez224@mail.com;cali;21;Regular;29/01/2022
+146;Diego García;diego.garcia146@mail.com;Bogotá;20;Nuevo;23/06/2023
+1440;Carlos Martínez;carlos.martinez1440@mail.com;MEDELLIN;29;Nuevo;24/08/2022
+374;Andrés Zapata;andres.zapata374@mail.com;Pereira;;Regular;9/12/2022
+1396;Sebastián Díaz;sebastian.diaz1396@mail.com;medellin;28;Nuevo;5/05/2023
+119;Santiago Gómez;santiago.gomez119@mail.com;PEREIRA;28;Regular;13/09/2022
+1160;Andrés Martínez;andres.martinez1160@mail.com;medellin;49;Nuevo;9/07/2024
+251;Valentina Cano;valentina.cano251@mail.com;Cali ;38;Regular;4/10/2023
+1488;Camila Rentería;;Bogota D.C.;43;Regular;18/04/2022
+1245;Natalia López;correo_invalido.com;Bogota D.C.;41;Regular;11/02/2023
+943;Natalia Rodríguez;natalia.rodriguez943@mail.com;Medellin ;43;Nuevo;4/11/2022
+10;JUAN MORENO                   ;juan.moreno10@mail.com;barranquilla;63;Regular;10/04/2023
+450;Daniela Hernández;daniela.hernandez450@mail.com;bucaramanga;49;Regular;18/03/2022
+932;Felipe Díaz;felipe.diaz932@mail.com;Barranquilla;28;Regular;5/07/2022
+709;Mateo López;correo_invalido.com;medellin;28;Premium;10/11/2022
+256;Valentina Hernández;valentina.hernandez256@mail.com;cali;24;Regular;10/08/2024
+594;Carlos López;carlos.lopez594@mail.com;Medellín;29;Regular;30/08/2022
+390;Valentina Torres;correo_invalido.com;Bogota D.C.;44;;27/06/2022
+1010;Sofía Gómez;sofia.gomez1010@mail.com;Cali ;49;Regular;26/04/2024
+1237;Camila Vargas;camila.vargas1237@mail.com;Medellín;34;Regular;16/03/2023
+558;Natalia Jiménez;;BOGOTA;35;Regular;26/04/2023
+1326;Santiago Mosquera;santiago.mosquera1326@mail.com;Barranquilla;44;Regular;13/01/2024
+887;CAMILA ZAPATA                 ;camila.zapata887@mail.com;Pereira;36;Premium;31/08/2023
+461;Felipe Mosquera;felipe.mosquera461@mail.com;cali;37;Regular;7/01/2023
+724;Juan Ramírez;juan.ramirez724@mail.com;MEDELLIN;32;Premium;7/04/2024
+1423;Sebastián Gómez;sebastian.gomez1423@mail.com;medellin;19;;16/10/2023
+145;Carlos Martínez;carlos.martinez145@mail.com;medellin;25;Regular;17/04/2022
+502;Isabella Rodríguez;isabella.rodriguez502@mail.com;Bogotá;36;Regular;18/12/2023
+1129;Sofía Vargas;sofia.vargas1129@mail.com;BOGOTA;30;Premium;8/10/2022
+740;Natalia Cano;natalia.cano740@mail.com;BOGOTA;33;Regular;29/04/2023
+1426;Diego Martínez;diego.martinez1426@mail.com;Cali ;53;Regular;24/11/2022
+869;Mateo Martínez;mateo.martinez869@mail.com;Bogota D.C.;46;Nuevo;5/05/2023
+732;Laura Gómez;laura.gomez732@mail.com;cali;49;Nuevo;25/09/2022
+540;Camila Torres;camila.torres540@mail.com;barranquilla;25;Nuevo;23/12/2023
+178;Valentina Ramírez;valentina.ramirez178@mail.com;Bogota D.C.;44;Premium;6/03/2024
+1490;Sofía Ramírez;sofia.ramirez1490@mail.com;cali;35;Regular;29/09/2022
+698;Sebastián Mosquera;sebastian.mosquera698@mail.com;Bogotá;34;Regular;18/11/2023
+1164;Sofía Torres;sofia.torres1164@mail.com;Medellín;52;Premium;28/07/2024
+1076;Valentina Hernández;valentina.hernandez1076@mail.com;CALI;30;Premium;5/08/2022
+924;Valentina Mosquera;valentina.mosquera924@mail.com;Medellín;24;Premium;23/12/2022
+950;Daniela Martínez;daniela.martinez950@mail.com;CALI;31;Regular;7/08/2022
+429;Camila Martínez;camila.martinez429@mail.com;Medellin ;30;Nuevo;20/07/2024
+8;Felipe Torres;felipe.torres8@mail.com;Bogota D.C.;58;Regular;22/01/2024
+911;Mariana Díaz;mariana.diaz911@mail.com;CALI;36;Regular;4/07/2024
+668;Diego Mosquera;;bogota;18;Nuevo;6/11/2022
+1389;Natalia Martínez;natalia.martinez1389@mail.com;medellin;25;Nuevo;16/07/2023
+358;Natalia Vargas;natalia.vargas358@mail.com;bogota;28;Regular;19/05/2022
+784;Juan Rentería;juan.renteria784@mail.com;Barranquilla;36;Regular;13/06/2023
+736;Isabella Rentería;isabella.renteria736@mail.com;CARTAGENA;34;Regular;15/05/2024
+330;Sofía Zapata;;Bogota D.C.;150;Nuevo;31/01/2023
+1352;Laura Ramírez;laura.ramirez1352@mail.com;Bogotá;31;Nuevo;15/01/2023
+1183;Felipe Ramírez;correo_invalido.com;medellin;31;Regular;18/01/2022
+1150;DIEGO HERNÁNDEZ               ;diego.hernandez1150@mail.com;cartagena;29;Regular;21/07/2022
+259;Valentina Vargas;valentina.vargas259@mail.com;Bucaramanga;58;Premium;27/03/2024
+942;Laura Rodríguez;correo_invalido.com;MEDELLIN;43;Nuevo;1/07/2022
+1210;Carlos Mosquera;;Cali ;-1;Regular;11/06/2024
+373;Laura Vargas;laura.vargas373@mail.com;Pereira;34;Regular;25/03/2023
+1135;Sebastián Gómez;sebastian.gomez1135@mail.com;bogota;33;Premium;24/03/2024
+1058;Mariana Mosquera;mariana.mosquera1058@mail.com;Medellín;22;Regular;17/10/2022
+143;Daniela Torres;daniela.torres143@mail.com;Bogota D.C.;18;Regular;22/02/2023
+526;Daniela Torres;daniela.torres526@mail.com;bogota;19;Regular;18/07/2024
+1171;Isabella Rentería;isabella.renteria1171@mail.com;Cali ;37;Regular;10/11/2023
+233;Camila Jiménez;camila.jimenez233@mail.com;barranquilla;41;Regular;6/10/2022
+1341;Sofía Torres;sofia.torres1341@mail.com;Barranquilla;42;;15/10/2022
+1465;Diego Jiménez;diego.jimenez1465@mail.com;MEDELLIN;43;Regular;18/05/2024
+441;Carlos Martínez;;Medellín;33;Nuevo;22/09/2023
+532;Valentina Martínez;valentina.martinez532@mail.com;bogota;36;Nuevo;3/07/2023
+1238;Juan López;correo_invalido.com;BOGOTA;40;Regular;27/05/2022
+227;Mariana Zapata;mariana.zapata227@mail.com;Bogota D.C.;56;Nuevo;9/01/2022
+1199;Mariana Martínez;mariana.martinez1199@mail.com;bogota;48;Nuevo;20/03/2023
+229;Sofía Torres;sofia.torres229@mail.com;medellin;38;Regular;9/08/2022
+1318;Sebastián Mosquera;sebastian.mosquera1318@mail.com;Cali ;37;Regular;25/05/2024
+1336;Carlos Díaz;carlos.diaz1336@mail.com;cali;34;Premium;14/01/2022
+213;MARIANA CANO                  ;mariana.cano213@mail.com;PEREIRA;37;Regular;15/01/2023
+886;Felipe Cano;felipe.cano886@mail.com;barranquilla;43;Nuevo;7/07/2023
+80;Isabella Vargas;isabella.vargas80@mail.com;CARTAGENA;20;Premium;30/11/2023
+149;Diego Zapata;diego.zapata149@mail.com;bucaramanga;18;Regular;3/07/2023
+815;Mariana López;mariana.lopez815@mail.com;BOGOTA;34;Regular;6/02/2022
+1480;Laura Torres;laura.torres1480@mail.com;CARTAGENA;43;Regular;18/06/2023
+965;Carlos Torres;;medellin;18;Premium;15/04/2023
+672;Sebastián Jiménez;sebastian.jimenez672@mail.com;MEDELLIN;;Regular;12/07/2024
+1190;Camila Zapata;camila.zapata1190@mail.com;bogota;55;Nuevo;1/01/2024
+556;Sofía Hernández;sofia.hernandez556@mail.com;Bogota D.C.;34;Regular;25/10/2023
+1408;Diego Zapata;;Medellin ;41;Regular;23/10/2023
+134;Sofía Cano;sofia.cano134@mail.com;CALI;20;Regular;4/03/2023
+1218;Felipe Jiménez;felipe.jimenez1218@mail.com;pereira;40;Nuevo;2/05/2023
+934;ISABELLA HERNÁNDEZ            ;isabella.hernandez934@mail.com;Bogota D.C.;57;Regular;10/11/2023
+1311;Sofía Díaz;sofia.diaz1311@mail.com;Medellín;32;Regular;24/06/2024
+824;Isabella Moreno;isabella.moreno824@mail.com;medellin;18;Premium;8/10/2022
+409;Natalia Rodríguez;natalia.rodriguez409@mail.com;CARTAGENA;;Regular;22/04/2022
+369;Camila Rodríguez;camila.rodriguez369@mail.com;bogota;36;Regular;30/08/2023
+508;Santiago Martínez;;MEDELLIN;54;Regular;29/08/2022
+1217;Sofía Ramírez;sofia.ramirez1217@mail.com;Bogota D.C.;26;Nuevo;1/12/2023
+505;Daniela Rentería;daniela.renteria505@mail.com;MEDELLIN;999;Premium;3/08/2024
+1371;Natalia García;natalia.garcia1371@mail.com;Cali ;24;Regular;6/01/2022
+348;Natalia Díaz;natalia.diaz348@mail.com;Cali ;29;Regular;11/07/2024
+387;Juan Moreno;juan.moreno387@mail.com;MEDELLIN;56;Premium;21/11/2022
+1;Juan Díaz;juan.diaz1@mail.com;CALI;25;Premium;7/05/2024
+1027;Juan Torres;juan.torres1027@mail.com;bucaramanga;36;;26/05/2023
+361;Diego Jiménez;;CALI;36;Regular;15/10/2023
+895;Felipe Torres;;Cali ;31;Regular;8/04/2022
+829;DIEGO RODRÍGUEZ               ;diego.rodriguez829@mail.com;CALI;33;Regular;13/06/2022
+1457;Carlos Gómez;carlos.gomez1457@mail.com;Medellin ;26;Regular;9/10/2023
+476;Mariana Rodríguez;mariana.rodriguez476@mail.com;MEDELLIN;21;Regular;12/04/2023
+1319;Mateo Martínez;mateo.martinez1319@mail.com;Bogota D.C.;34;Regular;27/01/2024
+58;Valentina Rentería;valentina.renteria58@mail.com;Bogota D.C.;33;Nuevo;29/01/2024
+638;Daniela Rodríguez;daniela.rodriguez638@mail.com;barranquilla;;Premium;29/06/2024
+1345;Valentina Torres;valentina.torres1345@mail.com;Medellin ;50;Regular;30/05/2023
+1080;Diego Vargas;;bucaramanga;18;Nuevo;28/08/2023
+1006;Natalia Gómez;;medellin;38;Regular;6/07/2022
+173;Mariana García;mariana.garcia173@mail.com;Barranquilla;33;Premium;14/12/2023
+451;CARLOS CANO                   ;carlos.cano451@mail.com;Pereira;37;Regular;18/09/2023
+126;Sebastián Zapata;sebastian.zapata126@mail.com;barranquilla;31;Regular;19/07/2023
+39;Daniela Jiménez;daniela.jimenez39@mail.com;CARTAGENA;37;Premium;20/10/2022
+531;SEBASTIÁN DÍAZ                ;sebastian.diaz531@mail.com;medellin;40;;11/09/2022
+858;CAMILA LÓPEZ                  ;;Bogotá;35;Regular;16/10/2023
+714;Mariana Gómez;mariana.gomez714@mail.com;Bogota D.C.;-1;Nuevo;14/12/2023
+91;Laura Jiménez;laura.jimenez91@mail.com;medellin;18;Regular;29/04/2022
+1494;Andrés Mosquera;andres.mosquera1494@mail.com;BOGOTA;25;Nuevo;24/04/2023
+182;Valentina Rodríguez;valentina.rodriguez182@mail.com;Cartagena;21;Premium;14/11/2023
+876;Sofía Zapata;sofia.zapata876@mail.com;MEDELLIN;47;Regular;14/05/2022
+1041;Felipe García;felipe.garcia1041@mail.com;Bogota D.C.;28;Nuevo;23/05/2023
+787;Camila Cano;camila.cano787@mail.com;B/manga;25;;22/02/2022
+415;Camila Hernández;camila.hernandez415@mail.com;medellin;44;Regular;13/05/2022
+252;Mateo Cano;mateo.cano252@mail.com;medellin;28;Regular;17/02/2023
+70;Mateo Zapata;mateo.zapata70@mail.com;Bogotá;28;Regular;9/06/2023
+804;Natalia Cano;natalia.cano804@mail.com;Bogotá;33;Regular;22/06/2023
+132;Sofía Cano;sofia.cano132@mail.com;CARTAGENA;33;Regular;26/01/2023
+301;Andrés Rodríguez;andres.rodriguez301@mail.com;CALI;37;Regular;6/03/2023
+1376;Carlos Díaz;carlos.diaz1376@mail.com;Medellín;36;Regular;25/08/2022
+327;Santiago Gómez;santiago.gomez327@mail.com;bogota;55;Regular;11/10/2022
+1273;Natalia López;natalia.lopez1273@mail.com;B/manga;32;Regular;18/05/2023
+1145;Andrés Torres;andres.torres1145@mail.com;bogota;18;Regular;11/02/2022
+500;Laura García;laura.garcia500@mail.com;BOGOTA;56;Regular;30/06/2022
+342;Daniela Gómez;daniela.gomez342@mail.com;Cali ;34;Regular;6/08/2022
+833;Mateo García;correo_invalido.com;CARTAGENA;31;Regular;15/12/2023
+365;Juan Mosquera;juan.mosquera365@mail.com;Cali ;36;Regular;24/08/2022
+496;Laura Rodríguez;laura.rodriguez496@mail.com;Barranquilla;44;Regular;30/03/2023
+1436;Juan López;juan.lopez1436@mail.com;Bogotá;33;Regular;21/10/2023
+339;Santiago López;santiago.lopez339@mail.com;Barranquilla;52;Premium;13/02/2024
+422;Felipe Díaz;felipe.diaz422@mail.com;BOGOTA;23;Regular;12/11/2022
+165;Laura Díaz;;bucaramanga;37;Regular;24/02/2024
+29;Sofía Rodríguez;sofia.rodriguez29@mail.com;Medellin ;45;Regular;14/03/2024
+517;Natalia Ramírez;natalia.ramirez517@mail.com;MEDELLIN;40;Regular;13/02/2023
+194;Andrés Ramírez;andres.ramirez194@mail.com;barranquilla;43;Nuevo;3/01/2024
+1025;Diego Rodríguez;diego.rodriguez1025@mail.com;bucaramanga;35;Regular;11/03/2023
+1403;Daniela Mosquera;daniela.mosquera1403@mail.com;medellin;42;Premium;24/07/2023
+946;Juan Cano;juan.cano946@mail.com;CALI;28;Regular;1/12/2022
+1402;Santiago Rentería;santiago.renteria1402@mail.com;Bucaramanga;31;Premium;22/04/2024
+170;CAMILA JIMÉNEZ                ;camila.jimenez170@mail.com;Cartagena;54;Regular;18/10/2022
+168;Valentina Moreno;valentina.moreno168@mail.com;Medellín;18;Regular;16/04/2023
+653;Santiago Mosquera;santiago.mosquera653@mail.com;Barranquilla;18;Regular;14/03/2023
+174;Felipe Rentería;felipe.renteria174@mail.com;medellin;29;Regular;17/11/2023
+519;Mateo Jiménez;correo_invalido.com;cali;32;Regular;31/08/2022
+1250;Carlos Zapata;carlos.zapata1250@mail.com;Medellin ;47;Nuevo;14/08/2023
+1236;Andrés Martínez;andres.martinez1236@mail.com;bogota;36;Nuevo;12/08/2023
+913;Laura Cano;laura.cano913@mail.com;BOGOTA;23;Regular;19/08/2022
+492;Diego Torres;diego.torres492@mail.com;CALI;;Nuevo;15/01/2022
+954;LAURA TORRES                  ;;Barranquilla;36;Regular;27/08/2023
+74;Valentina Mosquera;valentina.mosquera74@mail.com;CARTAGENA;23;Regular;18/08/2024
+1291;SANTIAGO CANO                 ;santiago.cano1291@mail.com;Cartagena;49;Nuevo;2/07/2023
+588;Juan Moreno;juan.moreno588@mail.com;BOGOTA;52;Regular;13/07/2024
+751;Carlos Díaz;carlos.diaz751@mail.com;Bogota D.C.;;Regular;4/09/2023
+658;Isabella Moreno;isabella.moreno658@mail.com;Medellin ;38;Regular;6/06/2022
+843;Natalia Díaz;natalia.diaz843@mail.com;B/quilla;25;Nuevo;20/07/2022
+235;Mateo Mosquera;mateo.mosquera235@mail.com;Cartagena;47;Nuevo;6/01/2022
+733;Natalia Zapata;natalia.zapata733@mail.com;Medellin ;29;Regular;17/05/2024
+215;Felipe Moreno;felipe.moreno215@mail.com;Bogota D.C.;59;Regular;25/05/2022
+163;LAURA MARTÍNEZ                ;laura.martinez163@mail.com;barranquilla;21;Regular;28/02/2023
+133;Juan Gómez;correo_invalido.com;Cali ;25;Regular;18/09/2024
+1456;Juan Zapata;juan.zapata1456@mail.com;bogota;34;Regular;26/08/2022
+1264;Diego Rodríguez;diego.rodriguez1264@mail.com;Bogotá;42;Nuevo;17/11/2022
+935;Mateo Torres;mateo.torres935@mail.com;CALI;32;Nuevo;5/12/2022
+109;MATEO LÓPEZ                   ;mateo.lopez109@mail.com;Bogota D.C.;41;Premium;1/10/2022
+569;Isabella Hernández;isabella.hernandez569@mail.com;medellin;26;Regular;22/03/2024
+891;Juan Torres;juan.torres891@mail.com;cali;27;Regular;18/09/2024
+948;Valentina Moreno;valentina.moreno948@mail.com;BOGOTA;32;Regular;2/06/2022
+1042;Diego Zapata;diego.zapata1042@mail.com;Bogota D.C.;41;Regular;25/09/2024
+885;Diego Martínez;diego.martinez885@mail.com;medellin;33;Regular;21/09/2024
+1303;Felipe Zapata;felipe.zapata1303@mail.com;Medellín;36;Nuevo;18/02/2024
+851;Carlos Díaz;carlos.diaz851@mail.com;MEDELLIN;38;Nuevo;9/05/2022
+735;Santiago Vargas;santiago.vargas735@mail.com;barranquilla;33;Nuevo;21/12/2022
+718;Mateo Zapata;mateo.zapata718@mail.com;Bucaramanga;41;Premium;4/07/2024
+455;Sebastián Zapata;sebastian.zapata455@mail.com;B/manga;35;Regular;15/10/2023
+265;Carlos Vargas;carlos.vargas265@mail.com;Medellin ;45;Regular;13/04/2023
+76;MATEO HERNÁNDEZ               ;mateo.hernandez76@mail.com;medellin;44;Regular;8/05/2022
+445;Sofía Ramírez;sofia.ramirez445@mail.com;cartagena;18;Regular;17/09/2024
+396;Diego Mosquera;diego.mosquera396@mail.com;medellin;36;Regular;2/04/2022
+177;Felipe Martínez;correo_invalido.com;Barranquilla;;Premium;31/01/2024
+1043;LAURA ZAPATA                  ;laura.zapata1043@mail.com;Bogota D.C.;27;Regular;17/04/2023
+1349;Felipe García;felipe.garcia1349@mail.com;Barranquilla;33;Premium;21/12/2022
+260;Sebastián Vargas;sebastian.vargas260@mail.com;Bucaramanga;47;Nuevo;23/02/2023
+1066;Laura Ramírez;laura.ramirez1066@mail.com;BOGOTA;33;Regular;8/09/2023
+596;Mariana Rentería;mariana.renteria596@mail.com;BOGOTA;39;Regular;23/09/2022
+62;Felipe García;felipe.garcia62@mail.com;Cali ;23;Regular;26/03/2022
+873;Juan Rodríguez;juan.rodriguez873@mail.com;Bogotá;43;Premium;15/10/2023
+1437;LAURA RENTERÍA                ;laura.renteria1437@mail.com;Bogotá;37;Regular;26/09/2024
+1448;CARLOS TORRES                 ;carlos.torres1448@mail.com;B/quilla;33;Regular;10/02/2022
+279;Juan García;juan.garcia279@mail.com;bogota;54;Regular;26/02/2023
+37;Diego Martínez;diego.martinez37@mail.com;B/quilla;41;Regular;11/08/2022
+663;Camila Ramírez;camila.ramirez663@mail.com;BOGOTA;38;Premium;1/12/2022
+1393;CARLOS HERNÁNDEZ              ;carlos.hernandez1393@mail.com;cali;37;Regular;16/11/2023
+1117;Carlos Zapata;carlos.zapata1117@mail.com;Medellin ;58;Regular;12/02/2024
+978;Sebastián Martínez;sebastian.martinez978@mail.com;medellin;35;Regular;21/06/2023
+739;Felipe Torres;felipe.torres739@mail.com;BOGOTA;46;Regular;6/06/2023
+192;Isabella Cano;isabella.cano192@mail.com;bucaramanga;58;Regular;24/05/2023
+920;Isabella Ramírez;isabella.ramirez920@mail.com;Bucaramanga;36;Regular;22/07/2022
+457;Valentina Díaz;valentina.diaz457@mail.com;cali;26;Nuevo;19/11/2023
+676;Felipe Rentería;felipe.renteria676@mail.com;Cali ;23;Premium;10/09/2023
+761;Valentina Rodríguez;valentina.rodriguez761@mail.com;cali;52;Regular;30/09/2023
+1394;Felipe Cano;felipe.cano1394@mail.com;cali;33;Nuevo;17/01/2023
+729;Mateo García;mateo.garcia729@mail.com;medellin;40;Regular;6/12/2022
+413;Daniela Rodríguez;daniela.rodriguez413@mail.com;bucaramanga;35;Regular;21/07/2022
+826;Juan Mosquera;juan.mosquera826@mail.com;PEREIRA;24;Premium;10/05/2024
+617;Santiago Zapata;santiago.zapata617@mail.com;MEDELLIN;30;Regular;29/04/2022
+115;Sofía Rodríguez;sofia.rodriguez115@mail.com;cartagena;32;Regular;28/02/2024
+418;Juan Torres;juan.torres418@mail.com;barranquilla;18;Regular;17/04/2022
+1470;Camila Moreno;camila.moreno1470@mail.com;medellin;63;Nuevo;14/05/2024
+970;Camila López;camila.lopez970@mail.com;Bogota D.C.;38;;9/03/2022
+605;Diego Mosquera;diego.mosquera605@mail.com;CALI;43;Nuevo;29/06/2022
+1476;Daniela Torres;daniela.torres1476@mail.com;Cartagena;25;Regular;23/04/2022
+90;Diego Rodríguez;diego.rodriguez90@mail.com;Medellin ;44;Nuevo;17/07/2023
+849;Diego López;diego.lopez849@mail.com;MEDELLIN;49;Regular;16/12/2023
+1179;Daniela Vargas;daniela.vargas1179@mail.com;B/quilla;999;Nuevo;6/08/2023
+1475;Carlos Rodríguez;carlos.rodriguez1475@mail.com;BOGOTA;55;Nuevo;28/06/2022
+754;Natalia Díaz;natalia.diaz754@mail.com;cali;42;Nuevo;3/06/2023
+499;Natalia García;natalia.garcia499@mail.com;cartagena;48;Regular;12/05/2022
+12;Carlos López;;Medellín;36;Regular;10/12/2022
+397;Camila Vargas;camila.vargas397@mail.com;CALI;24;Regular;16/05/2024
+285;Mateo Jiménez;mateo.jimenez285@mail.com;MEDELLIN;30;Nuevo;29/04/2023
+1067;Natalia Rentería;natalia.renteria1067@mail.com;medellin;28;Regular;21/02/2024
+691;Carlos Hernández;carlos.hernandez691@mail.com;MEDELLIN;33;;20/07/2022
+1384;Natalia Rodríguez;natalia.rodriguez1384@mail.com;Bogota D.C.;41;Nuevo;11/11/2022
+1445;Valentina Mosquera;valentina.mosquera1445@mail.com;Bogota D.C.;40;Premium;20/01/2022
+690;Mariana Vargas;mariana.vargas690@mail.com;B/manga;24;Regular;8/08/2022
+852;Mariana Rentería;mariana.renteria852@mail.com;CARTAGENA;27;Nuevo;10/07/2023
+160;Mariana García;mariana.garcia160@mail.com;MEDELLIN;18;Regular;17/09/2023
+896;Sebastián Moreno;sebastian.moreno896@mail.com;Pereira;23;Regular;3/06/2024
+1323;Sofía Martínez;sofia.martinez1323@mail.com;Medellín;38;Nuevo;9/10/2023
+258;Juan Vargas;juan.vargas258@mail.com;Pereira;31;Nuevo;20/01/2022
+336;Mariana Martínez;mariana.martinez336@mail.com;medellin;42;Nuevo;29/06/2023
+1449;Felipe Díaz;felipe.diaz1449@mail.com;Pereira;27;Regular;26/07/2024
+1040;Diego Torres;diego.torres1040@mail.com;Bogotá;51;Premium;27/01/2024
+516;JUAN HERNÁNDEZ                ;juan.hernandez516@mail.com;BOGOTA;44;Regular;2/06/2022
+1016;Diego Mosquera;diego.mosquera1016@mail.com;Cartagena;31;Nuevo;11/04/2023
+769;Valentina Gómez;valentina.gomez769@mail.com;B/quilla;40;Nuevo;24/05/2022
+1374;Laura López;laura.lopez1374@mail.com;MEDELLIN;49;Regular;8/04/2024
+762;Sofía Zapata;sofia.zapata762@mail.com;pereira;40;Regular;2/01/2024
+1134;Mariana Vargas;mariana.vargas1134@mail.com;Cali ;48;Premium;23/07/2024
+522;Valentina Moreno;valentina.moreno522@mail.com;medellin;23;Nuevo;21/09/2022
+23;Valentina López;valentina.lopez23@mail.com;bucaramanga;45;Nuevo;22/04/2023
+357;Valentina Hernández;valentina.hernandez357@mail.com;Medellin ;46;Regular;10/04/2022
+1310;Diego López;diego.lopez1310@mail.com;MEDELLIN;35;Nuevo;14/04/2023
+341;Isabella Ramírez;isabella.ramirez341@mail.com;MEDELLIN;38;Nuevo;5/05/2023
+432;Felipe Torres;felipe.torres432@mail.com;Cali ;30;Regular;1/04/2022
+474;MATEO HERNÁNDEZ               ;mateo.hernandez474@mail.com;Bogotá;18;Nuevo;9/08/2022
+218;Juan Ramírez;juan.ramirez218@mail.com;cali;20;Regular;8/12/2023
+912;Valentina Rodríguez;valentina.rodriguez912@mail.com;Pereira;33;Nuevo;22/01/2024
+1241;SOFÍA MARTÍNEZ                ;sofia.martinez1241@mail.com;Medellin ;42;Nuevo;6/02/2022
+1012;Mariana Mosquera;mariana.mosquera1012@mail.com;Bogota D.C.;35;Regular;12/03/2022
+1369;Carlos Mosquera;carlos.mosquera1369@mail.com;bucaramanga;32;Premium;17/01/2024
+94;Laura Rodríguez;laura.rodriguez94@mail.com;BOGOTA;37;Regular;11/10/2023
+1009;Felipe Ramírez;felipe.ramirez1009@mail.com;Bogotá;35;Nuevo;16/01/2022
+1071;Isabella Rentería;isabella.renteria1071@mail.com;MEDELLIN;37;Premium;22/07/2024
+1093;Diego Díaz;diego.diaz1093@mail.com;CALI;34;Regular;26/07/2022
+697;Felipe García;felipe.garcia697@mail.com;Medellín;31;Regular;1/12/2022
+1383;Andrés Vargas;andres.vargas1383@mail.com;bogota;24;Nuevo;3/10/2022
+997;Sofía Rentería;sofia.renteria997@mail.com;CALI;;Nuevo;3/09/2024
+154;Daniela Vargas;daniela.vargas154@mail.com;MEDELLIN;25;Premium;28/09/2022
+1100;Laura Ramírez;laura.ramirez1100@mail.com;Pereira;55;Regular;20/11/2023
+1420;Mateo Ramírez;mateo.ramirez1420@mail.com;Barranquilla;31;Regular;4/04/2024
+1337;Isabella Zapata;isabella.zapata1337@mail.com;Cali ;25;Nuevo;17/10/2022
+790;CAMILA RAMÍREZ                ;camila.ramirez790@mail.com;Bogota D.C.;31;Regular;20/04/2023
+581;Juan Mosquera;juan.mosquera581@mail.com;BOGOTA;;Regular;14/06/2024
+704;Valentina Hernández;valentina.hernandez704@mail.com;medellin;43;Regular;21/10/2023
+1297;Daniela Mosquera;daniela.mosquera1297@mail.com;cali;38;Regular;30/11/2022
+488;Sofía López;;cali;36;Regular;20/11/2022
+560;Diego Ramírez;diego.ramirez560@mail.com;medellin;43;Premium;24/06/2024
+1120;Mateo Zapata;mateo.zapata1120@mail.com;B/manga;30;Premium;20/09/2023
+802;Daniela Martínez;daniela.martinez802@mail.com;barranquilla;35;Regular;7/09/2022
+513;Diego Martínez;diego.martinez513@mail.com;medellin;29;Regular;7/03/2022
+634;Laura Ramírez;laura.ramirez634@mail.com;Bucaramanga;18;Regular;9/10/2022
+1142;Andrés Torres;andres.torres1142@mail.com;Barranquilla;34;Nuevo;4/04/2024
+1379;Sofía Mosquera;sofia.mosquera1379@mail.com;BOGOTA;48;Nuevo;13/12/2022
+791;Juan Ramírez;juan.ramirez791@mail.com;Pereira;27;Regular;3/03/2023
+117;Camila Rentería;camila.renteria117@mail.com;Medellín;30;Premium;9/09/2023
+741;Diego López;diego.lopez741@mail.com;bogota;43;Premium;3/12/2023
+1082;Carlos Torres;correo_invalido.com;Cartagena;40;Regular;26/03/2022
+831;Santiago Gómez;santiago.gomez831@mail.com;CALI;-1;Nuevo;2/02/2022
+120;Juan Zapata;juan.zapata120@mail.com;MEDELLIN;52;Regular;9/03/2024
+657;Mariana Torres;mariana.torres657@mail.com;Medellín;41;Regular;28/02/2022
+1467;ISABELLA LÓPEZ                ;isabella.lopez1467@mail.com;Bogota D.C.;25;Nuevo;14/12/2023
+636;Isabella Moreno;;bogota;46;Regular;27/11/2023
+370;Mariana Rentería;correo_invalido.com;cartagena;46;Regular;13/05/2023
+269;Sebastián Gómez;sebastian.gomez269@mail.com;MEDELLIN;;Regular;12/10/2022
+656;Sofía Torres;sofia.torres656@mail.com;Cartagena;26;Premium;28/07/2023
+936;CARLOS VARGAS                 ;carlos.vargas936@mail.com;pereira;40;Premium;13/03/2022
+823;Valentina Hernández;valentina.hernandez823@mail.com;Bogotá;33;Nuevo;1/10/2023
+867;Diego Hernández;;MEDELLIN;;Regular;14/12/2022
+47;Mateo Moreno;;medellin;44;Nuevo;24/10/2023
+1329;Isabella Moreno;isabella.moreno1329@mail.com;CARTAGENA;30;Regular;20/09/2023
+992;Sofía García;sofia.garcia992@mail.com;Bogotá;22;Regular;21/09/2022
+877;Sofía Mosquera;sofia.mosquera877@mail.com;CARTAGENA;29;Regular;16/06/2022
+774;Felipe Torres;felipe.torres774@mail.com;CARTAGENA;34;Nuevo;19/05/2023
+1081;Natalia Ramírez;natalia.ramirez1081@mail.com;MEDELLIN;30;Regular;17/07/2022
+5;Laura Vargas;laura.vargas5@mail.com;CARTAGENA;;Premium;28/01/2024
+1004;Natalia Gómez;correo_invalido.com;CARTAGENA;41;Regular;30/05/2022
+1340;Laura Zapata;laura.zapata1340@mail.com;Medellin ;44;Regular;26/05/2023
+264;Natalia Vargas;natalia.vargas264@mail.com;Medellín;20;Regular;3/07/2024
+1261;Daniela Martínez;daniela.martinez1261@mail.com;cali;18;Premium;16/08/2024
+1411;CAMILA GÓMEZ                  ;camila.gomez1411@mail.com;barranquilla;20;;24/08/2022
+444;Mateo Rodríguez;mateo.rodriguez444@mail.com;Medellín;59;Nuevo;25/05/2022
+1003;Sofía Rentería;sofia.renteria1003@mail.com;Pereira;33;Premium;8/10/2022
+1078;Valentina Torres;valentina.torres1078@mail.com;cartagena;35;Regular;21/09/2024
+838;Santiago Mosquera;santiago.mosquera838@mail.com;bogota;46;Regular;21/06/2023
+1381;Carlos Rodríguez;;Medellin ;41;Regular;3/04/2023
+305;Sofía Martínez;sofia.martinez305@mail.com;cali;43;Nuevo;29/01/2024
+1209;DANIELA JIMÉNEZ               ;daniela.jimenez1209@mail.com;MEDELLIN;38;Premium;8/05/2023
+314;Daniela Torres;;medellin;39;Nuevo;23/03/2024
+150;Camila Mosquera;camila.mosquera150@mail.com;Cartagena;44;Regular;24/12/2023
+1149;Felipe Cano;felipe.cano1149@mail.com;cali;20;Regular;28/03/2024
+575;Camila Jiménez;camila.jimenez575@mail.com;bogota;46;Nuevo;1/04/2024
+51;Mariana García;mariana.garcia51@mail.com;MEDELLIN;42;Premium;22/12/2022
+1206;Natalia García;natalia.garcia1206@mail.com;Bogota D.C.;18;Regular;18/10/2023
+727;Felipe Cano;felipe.cano727@mail.com;Barranquilla;29;Premium;2/09/2023
+834;Valentina Mosquera;valentina.mosquera834@mail.com;Medellin ;;Regular;20/01/2022
+1116;Mateo Moreno;mateo.moreno1116@mail.com;Bogotá;42;Regular;11/12/2022
+1167;Camila López;camila.lopez1167@mail.com;B/manga;33;Regular;25/05/2024
+471;Felipe Mosquera;felipe.mosquera471@mail.com;bogota;33;Regular;7/08/2022
+972;Laura Gómez;laura.gomez972@mail.com;Cartagena;23;Premium;21/06/2022
+654;Mariana Díaz;mariana.diaz654@mail.com;B/quilla;20;Regular;12/10/2023
+400;Daniela Hernández;daniela.hernandez400@mail.com;Medellín;41;Nuevo;23/10/2022
+512;Felipe Ramírez;correo_invalido.com;Bogotá;37;Regular;4/07/2022
+321;Andrés Hernández;andres.hernandez321@mail.com;Bucaramanga;18;;7/06/2022
+20;Mateo Torres;mateo.torres20@mail.com;Medellín;32;Regular;15/06/2022
+685;Valentina Moreno;valentina.moreno685@mail.com;BOGOTA;36;Premium;29/07/2023
+36;Juan Rodríguez;juan.rodriguez36@mail.com;bogota;54;Premium;3/12/2022
+903;Santiago Jiménez;;Barranquilla;32;Regular;12/03/2022
+828;Natalia Martínez;natalia.martinez828@mail.com;medellin;56;Nuevo;1/02/2023
+1386;Santiago Martínez;santiago.martinez1386@mail.com;medellin;41;Premium;27/05/2024
+408;Valentina Martínez;valentina.martinez408@mail.com;Medellin ;34;Premium;16/12/2023
+921;Diego García;diego.garcia921@mail.com;MEDELLIN;23;Regular;2/02/2024
+538;Juan Rodríguez;;Medellín;44;Regular;29/03/2022
+759;Valentina Rodríguez;;MEDELLIN;34;Regular;1/06/2023
+1063;Valentina Moreno;valentina.moreno1063@mail.com;Barranquilla;36;Premium;4/09/2024
+246;Juan Zapata;juan.zapata246@mail.com;cali;63;Premium;22/04/2022
+1128;Isabella Rodríguez;isabella.rodriguez1128@mail.com;bogota;23;Nuevo;30/03/2024
+785;Mateo Moreno;mateo.moreno785@mail.com;medellin;27;Regular;6/03/2024
+490;Sebastián Cano;sebastian.cano490@mail.com;medellin;27;Premium;26/08/2022
+155;Laura Martínez;laura.martinez155@mail.com;bucaramanga;47;Regular;10/05/2022
+962;Laura López;laura.lopez962@mail.com;CALI;48;Premium;3/09/2024
+854;Santiago Torres;;bogota;23;Regular;4/09/2023
+626;Santiago García;santiago.garcia626@mail.com;Bogota D.C.;36;Premium;11/06/2022
+686;Mariana García;mariana.garcia686@mail.com;medellin;55;Nuevo;15/04/2024
+570;Sebastián Ramírez;sebastian.ramirez570@mail.com;bogota;38;Regular;5/05/2022
+1468;Laura López;laura.lopez1468@mail.com;Bogota D.C.;49;Regular;30/08/2022
+18;Valentina Rodríguez;valentina.rodriguez18@mail.com;pereira;49;Regular;16/07/2024
+128;Mariana Vargas;mariana.vargas128@mail.com;Medellín;31;Regular;3/03/2022
+608;Sofía Martínez;sofia.martinez608@mail.com;Pereira;52;Regular;25/03/2023
+928;Daniela Ramírez;daniela.ramirez928@mail.com;cali;29;Nuevo;24/04/2022
+981;Sebastián Moreno;sebastian.moreno981@mail.com;BOGOTA;44;Premium;28/09/2023
+1383;Andrés Vargas;andres.vargas1383@mail.com;bogota;24;Nuevo;3/10/2022
+191;Isabella Rentería;isabella.renteria191@mail.com;Barranquilla;23;Regular;8/06/2024
+1140;Sofía Mosquera;sofia.mosquera1140@mail.com;MEDELLIN;26;Regular;1/02/2023
+993;Santiago Cano;santiago.cano993@mail.com;medellin;31;Regular;3/04/2023
+1064;Felipe Ramírez;felipe.ramirez1064@mail.com;bogota;25;Regular;22/12/2022
+1289;Juan Rodríguez;juan.rodriguez1289@mail.com;B/manga;31;Nuevo;18/02/2022
+607;Andrés Rentería;andres.renteria607@mail.com;Barranquilla;65;Regular;6/05/2023
+181;Carlos Zapata;carlos.zapata181@mail.com;B/quilla;21;Nuevo;24/12/2022
+302;Diego Torres;diego.torres302@mail.com;cali;31;Regular;24/05/2022
+497;Juan Díaz;;Bogota D.C.;49;Regular;20/12/2023
+1330;ANDRÉS MARTÍNEZ               ;andres.martinez1330@mail.com;barranquilla;24;Nuevo;15/09/2022
+1294;Camila Díaz;camila.diaz1294@mail.com;PEREIRA;45;Premium;30/06/2022
+1274;Isabella Jiménez;isabella.jimenez1274@mail.com;Medellín;64;Regular;31/10/2022
+518;Juan Jiménez;juan.jimenez518@mail.com;Medellin ;35;Regular;11/06/2022
+1070;Camila Cano;camila.cano1070@mail.com;Pereira;45;Nuevo;15/06/2024
+477;Diego Cano;diego.cano477@mail.com;bogota;50;Regular;5/03/2022
+158;Sofía Mosquera;sofia.mosquera158@mail.com;CARTAGENA;;Premium;24/07/2024
+1196;ISABELLA HERNÁNDEZ            ;isabella.hernandez1196@mail.com;Medellín;30;Regular;27/05/2024
+17;Sofía Torres;sofia.torres17@mail.com;MEDELLIN;50;Regular;13/01/2022
+1073;Mariana Jiménez;mariana.jimenez1073@mail.com;B/quilla;52;Regular;23/06/2024
+1200;SEBASTIÁN GÓMEZ               ;sebastian.gomez1200@mail.com;CARTAGENA;28;Premium;12/04/2024
+547;Laura Torres;laura.torres547@mail.com;Bogota D.C.;24;Regular;1/03/2023
+659;Juan Mosquera;correo_invalido.com;Bogota D.C.;48;Regular;21/07/2024
+1263;Mateo Hernández;mateo.hernandez1263@mail.com;Medellín;35;Nuevo;16/02/2024
+1020;Juan Zapata;juan.zapata1020@mail.com;MEDELLIN;33;Regular;7/10/2022
+1458;Mateo Torres;correo_invalido.com;Medellin ;33;Premium;8/04/2024
+960;Laura Rodríguez;laura.rodriguez960@mail.com;Bogota D.C.;25;Premium;13/09/2022
+1451;Daniela Rodríguez;daniela.rodriguez1451@mail.com;Medellín;36;Regular;23/04/2022
+284;Mateo Zapata;mateo.zapata284@mail.com;medellin;31;Regular;26/10/2023
+798;Mateo Torres;mateo.torres798@mail.com;Medellin ;18;Regular;12/03/2023
+226;Daniela Rentería;daniela.renteria226@mail.com;Medellin ;44;Regular;7/11/2023
+27;LAURA HERNÁNDEZ               ;laura.hernandez27@mail.com;BOGOTA;46;Nuevo;10/11/2022
+438;Natalia Díaz;natalia.diaz438@mail.com;cali;;Nuevo;9/03/2023
+1117;Carlos Zapata;carlos.zapata1117@mail.com;Medellin ;58;Regular;12/02/2024
+230;Valentina Gómez;valentina.gomez230@mail.com;BOGOTA;;Regular;7/08/2024
+38;DIEGO GÓMEZ                   ;diego.gomez38@mail.com;barranquilla;41;Nuevo;25/10/2023
+750;Valentina Ramírez;valentina.ramirez750@mail.com;Bogota D.C.;24;Nuevo;23/09/2024
+1046;Valentina Ramírez;valentina.ramirez1046@mail.com;bogota;36;Regular;17/03/2024
+470;Natalia Martínez;natalia.martinez470@mail.com;bogota;38;Regular;8/01/2023
+1317;Felipe Moreno;felipe.moreno1317@mail.com;Bogota D.C.;43;Regular;7/01/2023
+1492;Mateo Moreno;mateo.moreno1492@mail.com;Cartagena;37;Regular;24/12/2022
+688;Sebastián García;sebastian.garcia688@mail.com;cali;25;;6/07/2022
+1420;Mateo Ramírez;mateo.ramirez1420@mail.com;Barranquilla;31;Regular;4/04/2024
+640;Carlos Ramírez;carlos.ramirez640@mail.com;cartagena;52;Nuevo;1/07/2022
+1471;Natalia Vargas;natalia.vargas1471@mail.com;Bogota D.C.;32;Regular;9/09/2023
+1219;Mariana Vargas;mariana.vargas1219@mail.com;MEDELLIN;50;Premium;20/09/2023
+1159;Laura Moreno;laura.moreno1159@mail.com;medellin;0;;19/08/2022
+1288;Santiago Rodríguez;santiago.rodriguez1288@mail.com;bogota;41;Nuevo;16/10/2023
+1405;VALENTINA MORENO              ;valentina.moreno1405@mail.com;BOGOTA;30;Regular;28/08/2023
+801;Camila García;camila.garcia801@mail.com;Bucaramanga;18;Regular;12/09/2024
+161;Carlos Vargas;carlos.vargas161@mail.com;medellin;34;Regular;6/09/2023
+957;Laura Mosquera;laura.mosquera957@mail.com;cali;37;Regular;21/08/2024
+1187;Valentina López;valentina.lopez1187@mail.com;MEDELLIN;39;Premium;25/03/2022
+822;Isabella Rodríguez;isabella.rodriguez822@mail.com;Medellin ;32;Regular;8/06/2023
+1309;Laura Rentería;laura.renteria1309@mail.com;Medellín;34;Premium;13/02/2024
+878;FELIPE MARTÍNEZ               ;felipe.martinez878@mail.com;cali;25;Nuevo;11/03/2022
+914;Carlos Vargas;carlos.vargas914@mail.com;Bogotá;48;Regular;10/07/2022
+153;Natalia Rodríguez;natalia.rodriguez153@mail.com;Medellin ;26;Premium;14/10/2022
+1415;Sebastián Ramírez;sebastian.ramirez1415@mail.com;bogota;60;Regular;3/11/2023
+510;Santiago Moreno;santiago.moreno510@mail.com;cali;59;Regular;23/06/2023
+1136;Camila Rodríguez;camila.rodriguez1136@mail.com;BOGOTA;25;Regular;27/02/2024
+1251;Santiago López;santiago.lopez1251@mail.com;MEDELLIN;;Premium;30/07/2022
+1296;Sofía Cano;sofia.cano1296@mail.com;CALI;39;Regular;27/01/2024
+104;CAMILA HERNÁNDEZ              ;camila.hernandez104@mail.com;cartagena;49;Regular;26/07/2022
+587;Felipe Jiménez;felipe.jimenez587@mail.com;Bogota D.C.;31;Nuevo;4/11/2023
+1367;Daniela Hernández;daniela.hernandez1367@mail.com;Bogota D.C.;26;Nuevo;11/04/2022
+1144;Diego Torres;diego.torres1144@mail.com;cartagena;44;Regular;5/07/2023
+54;MATEO VARGAS                  ;mateo.vargas54@mail.com;BOGOTA;39;Regular;6/12/2023
+152;DANIELA RODRÍGUEZ             ;daniela.rodriguez152@mail.com;Medellín;37;;29/06/2023
+404;Carlos López;carlos.lopez404@mail.com;Medellín;23;Nuevo;17/08/2024
+1498;Mariana Hernández;mariana.hernandez1498@mail.com;MEDELLIN;43;Nuevo;6/05/2024
+208;Carlos Cano;carlos.cano208@mail.com;Bogotá;25;Regular;26/01/2023
+1459;DANIELA DÍAZ                  ;daniela.diaz1459@mail.com;medellin;18;Regular;28/02/2023
+1123;Daniela Gómez;daniela.gomez1123@mail.com;Medellin ;24;Regular;29/05/2024
+1357;ANDRÉS VARGAS                 ;andres.vargas1357@mail.com;cali;35;Regular;23/05/2022
+9;Santiago Mosquera;santiago.mosquera9@mail.com;medellin;38;Nuevo;24/09/2023
+1015;Sofía Gómez;sofia.gomez1015@mail.com;MEDELLIN;26;Premium;15/07/2023
+1385;Laura Hernández;laura.hernandez1385@mail.com;Bogota D.C.;22;Regular;3/06/2022
+1061;Mariana Vargas;mariana.vargas1061@mail.com;CALI;34;Nuevo;25/08/2024
+453;Mateo Gómez;mateo.gomez453@mail.com;Barranquilla;55;Regular;28/06/2024
+254;Andrés Ramírez;andres.ramirez254@mail.com;CARTAGENA;52;Regular;2/01/2022
+897;Sofía Zapata;sofia.zapata897@mail.com;MEDELLIN;55;Regular;4/11/2023
+1347;Diego Mosquera;diego.mosquera1347@mail.com;medellin;28;Nuevo;28/08/2022
+881;JUAN MARTÍNEZ                 ;juan.martinez881@mail.com;cartagena;27;Regular;24/08/2022
+1455;Sebastián García;sebastian.garcia1455@mail.com;Bogota D.C.;23;Regular;17/06/2024
+624;LAURA VARGAS                  ;laura.vargas624@mail.com;Medellín;30;Regular;5/12/2023
+346;Daniela Vargas;daniela.vargas346@mail.com;Cali ;27;Regular;13/12/2022
+1325;Diego Vargas;diego.vargas1325@mail.com;PEREIRA;29;Regular;16/12/2023
+263;Daniela Rodríguez;daniela.rodriguez263@mail.com;medellin;33;Nuevo;8/06/2023
+151;Diego López;diego.lopez151@mail.com;medellin;44;Nuevo;3/01/2023
+473;Laura Moreno;laura.moreno473@mail.com;B/quilla;18;Regular;11/03/2023
+641;Isabella Jiménez;isabella.jimenez641@mail.com;bucaramanga;67;Regular;9/02/2024
+1282;Felipe Cano;felipe.cano1282@mail.com;MEDELLIN;46;Nuevo;21/07/2022
+1478;Laura Cano;laura.cano1478@mail.com;Barranquilla;25;Regular;16/10/2022
+551;MARIANA MARTÍNEZ              ;mariana.martinez551@mail.com;PEREIRA;25;Regular;11/09/2022
+929;LAURA RENTERÍA                ;laura.renteria929@mail.com;Cali ;44;;14/07/2023
+489;Mariana López;mariana.lopez489@mail.com;pereira;40;Nuevo;8/01/2022
+1398;ISABELLA MORENO               ;isabella.moreno1398@mail.com;medellin;25;Nuevo;9/07/2023
+1172;Isabella Mosquera;isabella.mosquera1172@mail.com;Bogotá;32;Nuevo;12/03/2022
+147;Camila Hernández;camila.hernandez147@mail.com;Bogota D.C.;34;Nuevo;12/07/2023
+403;Andrés Jiménez;andres.jimenez403@mail.com;cartagena;37;Regular;1/12/2022
+955;Mariana Mosquera;mariana.mosquera955@mail.com;CALI;30;Nuevo;7/06/2024
+1447;Carlos Vargas;carlos.vargas1447@mail.com;bogota;999;Premium;18/03/2022
+660;Daniela Hernández;daniela.hernandez660@mail.com;medellin;44;Regular;27/03/2023
+464;Laura Mosquera;laura.mosquera464@mail.com;medellin;64;Regular;18/03/2023
+187;VALENTINA RAMÍREZ             ;valentina.ramirez187@mail.com;BOGOTA;45;Regular;12/03/2022
+1148;Mariana Rentería;mariana.renteria1148@mail.com;B/quilla;34;Premium;28/02/2022
+1225;Laura Rentería;laura.renteria1225@mail.com;Medellin ;28;Nuevo;19/07/2024
+609;Carlos García;carlos.garcia609@mail.com;bogota;44;Regular;17/10/2023
+144;Laura Vargas;laura.vargas144@mail.com;Medellín;42;Premium;20/09/2023
+752;Valentina Díaz;valentina.diaz752@mail.com;B/quilla;37;Premium;2/06/2022
+982;Felipe Mosquera;felipe.mosquera982@mail.com;Medellin ;35;Premium;23/02/2024
+198;Juan Martínez;juan.martinez198@mail.com;barranquilla;48;Regular;25/08/2022
+884;Valentina Ramírez;valentina.ramirez884@mail.com;medellin;;Regular;25/12/2023
+280;Juan Moreno;juan.moreno280@mail.com;BOGOTA;40;Regular;12/09/2022
+294;Andrés García;andres.garcia294@mail.com;Cali ;59;Nuevo;8/11/2022
+1406;Valentina Mosquera;correo_invalido.com;CALI;-1;Nuevo;16/10/2023
+401;Carlos Díaz;carlos.diaz401@mail.com;CALI;32;Regular;25/04/2022
+123;Isabella Cano;isabella.cano123@mail.com;Cartagena;18;Regular;20/04/2024
+1208;Felipe García;felipe.garcia1208@mail.com;medellin;41;Nuevo;21/02/2022
+203;Mateo Moreno;mateo.moreno203@mail.com;bogota;54;Regular;22/05/2023
+836;Mariana Díaz;mariana.diaz836@mail.com;Cali ;31;Nuevo;9/02/2023
+247;Mariana Zapata;mariana.zapata247@mail.com;Barranquilla;50;Regular;27/03/2024
+1464;Camila Gómez;;Cali ;51;Regular;28/09/2023
+1450;Juan Díaz;juan.diaz1450@mail.com;Cartagena;54;Regular;11/05/2023
+1154;Natalia Hernández;natalia.hernandez1154@mail.com;Barranquilla;29;Regular;28/02/2022
+385;Camila Vargas;camila.vargas385@mail.com;bogota;27;Nuevo;30/03/2024
+1361;Juan López;juan.lopez1361@mail.com;bogota;;Regular;19/08/2024
+855;Daniela García;daniela.garcia855@mail.com;Bogotá;31;Nuevo;11/07/2023
+220;Natalia Díaz;natalia.diaz220@mail.com;Cartagena;18;Premium;23/03/2022
+642;Natalia Cano;natalia.cano642@mail.com;bogota;44;Regular;28/01/2023
+2;Mariana García;mariana.garcia2@mail.com;Pereira;41;Regular;26/03/2022
+113;Sofía Moreno;sofia.moreno113@mail.com;B/quilla;50;Regular;29/03/2023
+699;Camila Vargas;camila.vargas699@mail.com;MEDELLIN;36;Nuevo;28/05/2023
+1473;Mateo Vargas;mateo.vargas1473@mail.com;medellin;34;Regular;24/11/2022
+952;Daniela Cano;daniela.cano952@mail.com;B/quilla;24;Regular;22/05/2024
+1356;Mateo Gómez;mateo.gomez1356@mail.com;B/manga;32;Nuevo;19/05/2022
+1292;Diego Martínez;diego.martinez1292@mail.com;Medellín;37;Regular;16/03/2023
+1395;Santiago García;santiago.garcia1395@mail.com;PEREIRA;54;Premium;10/05/2023
+442;Daniela García;daniela.garcia442@mail.com;BOGOTA;24;Premium;11/08/2024
+1137;Felipe Hernández;;Bogota D.C.;37;;21/01/2022
+1257;SANTIAGO CANO                 ;santiago.cano1257@mail.com;Cartagena;32;Premium;27/12/2023
+664;Santiago Cano;santiago.cano664@mail.com;BOGOTA;48;Regular;2/10/2022
+1469;Mariana Jiménez;;Cali ;37;Regular;3/02/2023
+1258;Sofía Moreno;sofia.moreno1258@mail.com;CALI;20;Regular;15/06/2024
+1486;DIEGO MORENO                  ;;Medellín;32;Regular;23/09/2024
+318;Felipe García;felipe.garcia318@mail.com;Bogotá;24;Regular;2/07/2023
+649;CARLOS MOSQUERA               ;carlos.mosquera649@mail.com;B/quilla;29;Nuevo;7/04/2022
+710;Mateo Martínez;mateo.martinez710@mail.com;MEDELLIN;50;Premium;26/06/2024
+1283;Laura Rentería;laura.renteria1283@mail.com;Cali ;34;Regular;3/05/2022
+973;Mateo Ramírez;mateo.ramirez973@mail.com;barranquilla;40;Nuevo;2/05/2023
+628;Andrés Moreno;andres.moreno628@mail.com;Bogota D.C.;28;Regular;10/08/2023
+633;Laura Díaz;laura.diaz633@mail.com;pereira;37;Regular;19/10/2023
+1307;Daniela García;daniela.garcia1307@mail.com;Bogota D.C.;21;Nuevo;21/08/2023
+1249;Andrés Ramírez;andres.ramirez1249@mail.com;BOGOTA;25;Nuevo;29/07/2024
+452;Natalia Vargas;natalia.vargas452@mail.com;Medellín;42;Nuevo;22/07/2022
+1255;Isabella Zapata;isabella.zapata1255@mail.com;bucaramanga;38;Premium;1/01/2024
+1372;Andrés Zapata;;bogota;29;Regular;22/07/2023
+1355;Santiago Jiménez;santiago.jimenez1355@mail.com;Barranquilla;;Premium;23/07/2023
+1042;Diego Zapata;diego.zapata1042@mail.com;Bogota D.C.;41;Regular;25/09/2024
+1425;Daniela Ramírez;daniela.ramirez1425@mail.com;Medellín;32;Regular;25/12/2022
+796;Daniela Rentería;daniela.renteria796@mail.com;medellin;34;Regular;22/11/2023
+646;Andrés Torres;andres.torres646@mail.com;Bucaramanga;37;Nuevo;24/02/2023
+1013;Santiago Zapata;santiago.zapata1013@mail.com;Medellin ;23;Regular;22/04/2024
+557;Felipe Jiménez;;pereira;57;Regular;25/08/2023
+682;Valentina López;valentina.lopez682@mail.com;PEREIRA;48;Regular;11/04/2022
+578;Sofía Torres;sofia.torres578@mail.com;medellin;52;Premium;14/01/2023
+1110;Camila Mosquera;camila.mosquera1110@mail.com;BOGOTA;52;Nuevo;13/01/2022
+1267;Camila Hernández;camila.hernandez1267@mail.com;Bogotá;28;Regular;6/08/2022
+1184;Mateo Rentería;mateo.renteria1184@mail.com;cali;38;Regular;5/05/2022
+525;Andrés Gómez;andres.gomez525@mail.com;BOGOTA;52;Regular;9/07/2022
+1060;Daniela Vargas;daniela.vargas1060@mail.com;MEDELLIN;20;Premium;2/12/2023
+541;Felipe García;felipe.garcia541@mail.com;Bogotá;36;Regular;13/06/2024
+1195;Sofía Cano;sofia.cano1195@mail.com;Cartagena;65;Nuevo;31/03/2023
+749;Andrés Martínez;andres.martinez749@mail.com;BOGOTA;18;;27/02/2023
+1428;Natalia Hernández;natalia.hernandez1428@mail.com;Cali ;48;Nuevo;27/08/2024
+485;Mateo Moreno;mateo.moreno485@mail.com;Cali ;;Regular;21/12/2023
+96;Daniela Martínez;daniela.martinez96@mail.com;CALI;45;Nuevo;18/02/2024
+1021;Camila Torres;camila.torres1021@mail.com;Medellin ;45;Regular;3/08/2023
+564;Valentina Jiménez;valentina.jimenez564@mail.com;medellin;52;Premium;22/12/2022
+1265;Santiago López;santiago.lopez1265@mail.com;Medellin ;32;Regular;27/10/2022
+743;Isabella Torres;isabella.torres743@mail.com;Bogota D.C.;44;Regular;3/07/2023
+864;Mariana Gómez;mariana.gomez864@mail.com;B/manga;18;Nuevo;8/05/2022
+892;FELIPE LÓPEZ                  ;felipe.lopez892@mail.com;B/quilla;43;Regular;4/06/2023
+1039;Laura Díaz;laura.diaz1039@mail.com;Medellín;24;Regular;28/01/2022
+207;Mariana Zapata;mariana.zapata207@mail.com;Medellin ;23;Premium;26/04/2024
+393;ANDRÉS CANO                   ;andres.cano393@mail.com;cali;38;Regular;18/11/2022
+795;Laura Jiménez;laura.jimenez795@mail.com;Bogota D.C.;32;Nuevo;9/04/2022
+871;Mateo Rodríguez;mateo.rodriguez871@mail.com;bogota;32;Premium;27/08/2024
+398;Santiago Mosquera;santiago.mosquera398@mail.com;medellin;25;Regular;25/05/2024
+767;SEBASTIÁN MORENO              ;sebastian.moreno767@mail.com;B/quilla;30;Regular;22/05/2022
+1418;Mateo Zapata;mateo.zapata1418@mail.com;CARTAGENA;49;Nuevo;14/02/2022
+1242;Mariana Gómez;mariana.gomez1242@mail.com;CARTAGENA;47;Regular;12/10/2022
+1029;Sebastián Gómez;sebastian.gomez1029@mail.com;CARTAGENA;999;Nuevo;17/07/2024
+643;Diego Zapata;diego.zapata643@mail.com;Barranquilla;38;Regular;8/02/2023
+613;Mariana Cano;mariana.cano613@mail.com;Medellín;18;Nuevo;4/07/2022
+961;Valentina Hernández;valentina.hernandez961@mail.com;cartagena;62;Regular;15/01/2024
+726;Juan Vargas;;Medellin ;39;Regular;10/02/2024
+684;Carlos Moreno;carlos.moreno684@mail.com;Medellín;36;Regular;4/02/2024
+99;Isabella Mosquera;isabella.mosquera99@mail.com;Cartagena;31;Regular;16/01/2022
+805;Felipe Cano;felipe.cano805@mail.com;BOGOTA;31;Premium;26/11/2022
+407;Laura García;laura.garcia407@mail.com;Bogota D.C.;35;Nuevo;21/01/2024
+503;Carlos Ramírez;carlos.ramirez503@mail.com;PEREIRA;30;Nuevo;25/09/2022
+1072;Santiago Cano;santiago.cano1072@mail.com;Cali ;38;Premium;6/06/2022
+1057;Mateo Rentería;mateo.renteria1057@mail.com;MEDELLIN;32;Regular;15/06/2024
+930;SEBASTIÁN GARCÍA              ;sebastian.garcia930@mail.com;Barranquilla;32;;22/07/2023
+780;Diego Moreno;diego.moreno780@mail.com;cali;33;Nuevo;6/03/2024
+201;Andrés García;andres.garcia201@mail.com;Bucaramanga;38;Nuevo;13/06/2023
+135;Mariana Ramírez;mariana.ramirez135@mail.com;PEREIRA;38;Regular;20/03/2022
+1052;Andrés Hernández;andres.hernandez1052@mail.com;BOGOTA;;Premium;12/02/2022
+41;VALENTINA TORRES              ;valentina.torres41@mail.com;CARTAGENA;34;Premium;18/10/2023
+1018;Mateo Díaz;mateo.diaz1018@mail.com;Medellin ;37;Regular;14/08/2024
+231;Mateo Rentería;mateo.renteria231@mail.com;B/manga;32;Regular;9/07/2023
+379;Laura Jiménez;laura.jimenez379@mail.com;Bogota D.C.;48;Regular;9/03/2024
+289;Sofía Torres;sofia.torres289@mail.com;cartagena;29;Premium;19/04/2024
+419;DANIELA TORRES                ;daniela.torres419@mail.com;Cali ;42;Nuevo;28/02/2022
+392;Valentina López;valentina.lopez392@mail.com;B/quilla;30;Regular;31/05/2024
+593;Santiago Rentería;santiago.renteria593@mail.com;CALI;36;Regular;23/10/2023
+1163;Diego Martínez;diego.martinez1163@mail.com;Bogota D.C.;36;Regular;9/10/2023
+1087;Mariana Hernández;mariana.hernandez1087@mail.com;BOGOTA;51;Regular;2/02/2024
+648;Sofía Cano;sofia.cano648@mail.com;Pereira;;Regular;24/06/2022
+1153;Laura Zapata;laura.zapata1153@mail.com;cartagena;38;Regular;19/11/2022
+1368;Mateo Martínez;mateo.martinez1368@mail.com;CALI;46;Nuevo;8/01/2023
+521;Andrés García;andres.garcia521@mail.com;cali;44;Nuevo;14/10/2022
+65;Laura Díaz;laura.diaz65@mail.com;B/quilla;35;Regular;7/10/2022
+15;Felipe López;felipe.lopez15@mail.com;B/manga;30;Premium;10/10/2022
+1181;Sebastián Gómez;sebastian.gomez1181@mail.com;CARTAGENA;18;Nuevo;13/06/2024
+1065;Mariana Torres;mariana.torres1065@mail.com;cali;21;Nuevo;9/05/2022
+493;Mariana García;mariana.garcia493@mail.com;BOGOTA;53;Nuevo;31/10/2023
+380;Daniela Gómez;;cali;36;Regular;4/04/2022
+188;Laura Ramírez;laura.ramirez188@mail.com;Bogotá;34;Regular;1/09/2023
+764;Natalia Díaz;natalia.diaz764@mail.com;Medellín;35;Nuevo;19/09/2023
+217;Juan Moreno;juan.moreno217@mail.com;BOGOTA;59;Regular;4/11/2023
+792;Mateo Hernández;mateo.hernandez792@mail.com;Barranquilla;24;Regular;13/09/2022
+1077;Felipe García;felipe.garcia1077@mail.com;Cali ;34;Nuevo;2/08/2023
+879;Sofía Zapata;sofia.zapata879@mail.com;Medellin ;;Regular;5/08/2024
+338;Andrés García;andres.garcia338@mail.com;bogota;38;Premium;23/10/2023
+720;Sebastián López;sebastian.lopez720@mail.com;Bogota D.C.;31;Premium;3/06/2023
+296;Sofía López;;Bogota D.C.;;Regular;5/02/2023
+1017;Laura Jiménez;correo_invalido.com;Medellin ;;Regular;18/05/2023
+1276;Felipe García;felipe.garcia1276@mail.com;bogota;30;Premium;4/06/2022
+456;Sofía Ramírez;;pereira;;Regular;20/05/2022
+440;Laura López;laura.lopez440@mail.com;MEDELLIN;28;Regular;24/05/2022
+816;Diego Rodríguez;diego.rodriguez816@mail.com;BOGOTA;32;Regular;13/03/2022
+270;Sebastián López;;Cartagena;38;Nuevo;1/09/2024
+996;Isabella López;isabella.lopez996@mail.com;Bogotá;54;Regular;21/01/2022
+202;Natalia Martínez;natalia.martinez202@mail.com;Pereira;41;Regular;1/03/2023
+162;Isabella Vargas;isabella.vargas162@mail.com;cali;43;Nuevo;21/04/2023
+730;Isabella Zapata;isabella.zapata730@mail.com;cali;55;Regular;7/02/2024
+402;Mariana Díaz;mariana.diaz402@mail.com;Medellín;29;Regular;2/03/2023
+703;Valentina Rodríguez;valentina.rodriguez703@mail.com;B/manga;50;Regular;13/08/2023
+1130;Isabella Rodríguez;isabella.rodriguez1130@mail.com;Medellín;40;Regular;4/01/2022
+566;Santiago Díaz;santiago.diaz566@mail.com;bucaramanga;24;;3/10/2023
+1414;Mariana López;mariana.lopez1414@mail.com;cali;30;Regular;29/05/2022
+1022;Juan Rodríguez;juan.rodriguez1022@mail.com;Cali ;32;Regular;17/08/2024
+1026;Camila Hernández;camila.hernandez1026@mail.com;Medellín;999;Nuevo;11/10/2022
+1412;Sofía Gómez;sofia.gomez1412@mail.com;medellin;41;Premium;1/12/2022
+1105;Daniela Rentería;daniela.renteria1105@mail.com;MEDELLIN;52;Regular;7/07/2022
+206;Daniela Mosquera;daniela.mosquera206@mail.com;Pereira;44;Regular;2/01/2023
+35;Natalia Mosquera;;medellin;42;Regular;11/08/2022
+776;Carlos Ramírez;carlos.ramirez776@mail.com;Medellín;38;Nuevo;5/05/2024
+509;Daniela Rentería;daniela.renteria509@mail.com;Medellin ;43;Nuevo;29/10/2022
+1452;Camila Díaz;camila.diaz1452@mail.com;Barranquilla;38;Regular;17/10/2023
+1479;Santiago García;santiago.garcia1479@mail.com;Barranquilla;22;Regular;5/02/2024
+52;Santiago Mosquera;santiago.mosquera52@mail.com;bogota;34;Regular;7/05/2023
+1391;DANIELA MARTÍNEZ              ;daniela.martinez1391@mail.com;Medellín;25;Nuevo;23/06/2024
+92;Mariana Hernández;mariana.hernandez92@mail.com;Medellín;41;Regular;16/10/2023
+1364;Santiago Vargas;santiago.vargas1364@mail.com;medellin;37;Nuevo;20/06/2024
+898;Camila García;camila.garcia898@mail.com;MEDELLIN;53;Regular;25/06/2022
+565;Natalia Vargas;natalia.vargas565@mail.com;bogota;47;Nuevo;12/02/2024
+1370;Isabella López;isabella.lopez1370@mail.com;medellin;48;Regular;30/07/2023
+777;Laura López;laura.lopez777@mail.com;CALI;44;Regular;29/01/2024
+242;Sebastián Jiménez;sebastian.jimenez242@mail.com;medellin;55;Regular;6/01/2023
+14;Mariana Hernández;mariana.hernandez14@mail.com;B/quilla;48;Premium;19/09/2022
+316;Isabella Gómez;isabella.gomez316@mail.com;bogota;36;Premium;31/05/2024
+601;SEBASTIÁN CANO                ;sebastian.cano601@mail.com;barranquilla;33;Regular;17/03/2023
+388;Diego Ramírez;diego.ramirez388@mail.com;Medellin ;39;Regular;1/09/2023
+1298;Isabella Vargas;isabella.vargas1298@mail.com;bogota;22;Nuevo;7/06/2022
+167;Andrés Rentería;andres.renteria167@mail.com;cartagena;45;Nuevo;20/07/2023
+841;Daniela Ramírez;daniela.ramirez841@mail.com;MEDELLIN;21;Regular;3/06/2024
+21;Sofía Mosquera;sofia.mosquera21@mail.com;BOGOTA;35;Premium;1/06/2022
+647;Mateo Martínez;mateo.martinez647@mail.com;medellin;29;Nuevo;26/09/2024
+1155;Daniela Mosquera;daniela.mosquera1155@mail.com;BOGOTA;52;Regular;18/01/2022
+832;Santiago Mosquera;santiago.mosquera832@mail.com;bogota;43;Nuevo;6/09/2022
+1268;Andrés Zapata;andres.zapata1268@mail.com;CALI;30;Regular;17/04/2023
+563;Mateo Martínez;correo_invalido.com;BOGOTA;35;Regular;30/06/2022
+414;VALENTINA RENTERÍA            ;valentina.renteria414@mail.com;bogota;35;Nuevo;16/09/2024
+687;Laura García;laura.garcia687@mail.com;cartagena;18;Premium;13/03/2023
+958;Isabella Cano;isabella.cano958@mail.com;Medellín;29;Regular;11/07/2023
+190;Daniela Gómez;daniela.gomez190@mail.com;BOGOTA;32;Nuevo;17/08/2024
+976;Santiago Ramírez;santiago.ramirez976@mail.com;Medellin ;30;Premium;18/05/2024
+700;Juan Martínez;juan.martinez700@mail.com;CALI;18;Regular;24/06/2024
+1500;Diego Moreno;diego.moreno1500@mail.com;medellin;32;Nuevo;10/02/2024
+511;Carlos Torres;carlos.torres511@mail.com;MEDELLIN;31;Regular;21/07/2023
+1083;CARLOS GARCÍA                 ;carlos.garcia1083@mail.com;Medellin ;37;Regular;17/09/2022
+475;Isabella Díaz;isabella.diaz475@mail.com;medellin;40;Regular;15/05/2022
+857;Santiago Ramírez;santiago.ramirez857@mail.com;Bogota D.C.;18;Regular;22/07/2024
+748;Andrés Martínez;andres.martinez748@mail.com;cali;29;Regular;21/01/2023
+253;Santiago Moreno;santiago.moreno253@mail.com;bucaramanga;41;Regular;26/07/2022
+22;Andrés Jiménez;andres.jimenez22@mail.com;BOGOTA;35;Regular;15/09/2024
+1338;Daniela Cano;daniela.cano1338@mail.com;MEDELLIN;45;Regular;3/01/2022
+460;Juan Martínez;juan.martinez460@mail.com;CALI;33;Nuevo;14/10/2023
+1185;Laura Díaz;laura.diaz1185@mail.com;bogota;42;Regular;14/11/2023
+277;Mateo Hernández;mateo.hernandez277@mail.com;barranquilla;;Regular;10/04/2024
+956;Sebastián Torres;sebastian.torres956@mail.com;Bogotá;35;Regular;26/06/2022
+1216;Juan Torres;juan.torres1216@mail.com;medellin;32;Regular;10/11/2022
+386;Juan Martínez;;Bogota D.C.;31;Nuevo;10/07/2022
+806;Mariana Gómez;mariana.gomez806@mail.com;Bogota D.C.;45;Regular;15/03/2023
+1438;Isabella Jiménez;isabella.jimenez1438@mail.com;Medellín;37;Regular;18/09/2024
+1269;Carlos Torres;carlos.torres1269@mail.com;CARTAGENA;36;Regular;16/04/2022
+344;Sofía Mosquera;sofia.mosquera344@mail.com;Bucaramanga;18;Regular;16/05/2024
+770;Laura Zapata;laura.zapata770@mail.com;cartagena;32;Regular;25/05/2023
+1333;Laura García;laura.garcia1333@mail.com;BOGOTA;28;Regular;13/08/2024
+131;Sebastián Vargas;sebastian.vargas131@mail.com;bogota;;Regular;7/11/2022
+872;Santiago Mosquera;santiago.mosquera872@mail.com;Bogota D.C.;21;Nuevo;17/03/2024
+1124;Santiago Cano;santiago.cano1124@mail.com;B/manga;40;Regular;9/03/2024
+1397;Sebastián Moreno;sebastian.moreno1397@mail.com;PEREIRA;51;Premium;12/10/2022
+88;Daniela Gómez;daniela.gomez88@mail.com;CALI;71;Nuevo;3/06/2022
+1483;Daniela Rentería;daniela.renteria1483@mail.com;MEDELLIN;42;Nuevo;17/05/2024
+331;Sofía Hernández;sofia.hernandez331@mail.com;bogota;21;Regular;28/06/2022
+1239;Daniela Torres;daniela.torres1239@mail.com;barranquilla;50;Nuevo;17/12/2023
+467;Valentina Hernández;valentina.hernandez467@mail.com;B/quilla;47;Regular;29/07/2022
+122;Isabella Rodríguez;;Bogota D.C.;44;Nuevo;22/07/2023
+1045;Felipe Rentería;felipe.renteria1045@mail.com;Bogotá;;Regular;8/05/2022
+1096;Juan Martínez;juan.martinez1096@mail.com;Bucaramanga;43;Regular;13/08/2023
+1131;Laura Cano;laura.cano1131@mail.com;MEDELLIN;33;Regular;21/03/2023
+1295;Carlos Gómez;carlos.gomez1295@mail.com;cartagena;38;Nuevo;18/03/2023
+861;Carlos Moreno;carlos.moreno861@mail.com;Cartagena;30;Regular;3/07/2022
+1460;Sofía Torres;sofia.torres1460@mail.com;Bucaramanga;24;Regular;28/08/2024
+1127;Diego Zapata;diego.zapata1127@mail.com;Cali ;29;Nuevo;23/02/2024
